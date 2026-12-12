@@ -1,0 +1,2740 @@
+{
+ "champion": [
+  {
+   "id": "champ-name",
+   "category": "champion",
+   "text": "Name a world chess champion.",
+   "answers": [
+    {
+     "display": "Magnus Carlsen",
+     "tier": "pawn",
+     "count": 91400,
+     "aliases": [
+      "Carlsen",
+      "Magnus"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Garry Kasparov",
+     "tier": "pawn",
+     "count": 86300,
+     "aliases": [
+      "Kasparov",
+      "Gary Kasparov"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Bobby Fischer",
+     "tier": "knight",
+     "count": 74800,
+     "aliases": [
+      "Fischer",
+      "Robert Fischer"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Anatoly Karpov",
+     "tier": "knight",
+     "count": 54200,
+     "aliases": [
+      "Karpov"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Mikhail Tal",
+     "tier": "knight",
+     "count": 51600,
+     "aliases": [
+      "Tal",
+      "Mihails Tals"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Jos├® Ra├║l Capablanca",
+     "tier": "knight",
+     "count": 43800,
+     "aliases": [
+      "Capablanca",
+      "Jose Raul Capablanca"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Viswanathan Anand",
+     "tier": "bishop",
+     "count": 38900,
+     "aliases": [
+      "Anand",
+      "Vishy Anand"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Vladimir Kramnik",
+     "tier": "bishop",
+     "count": 32400,
+     "aliases": [
+      "Kramnik"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Alexander Alekhine",
+     "tier": "bishop",
+     "count": 27600,
+     "aliases": [
+      "Alekhine"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Emanuel Lasker",
+     "tier": "rook",
+     "count": 22100,
+     "aliases": [
+      "Lasker"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Tigran Petrosian",
+     "tier": "rook",
+     "count": 17600,
+     "aliases": [
+      "Petrosian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Boris Spassky",
+     "tier": "rook",
+     "count": 15900,
+     "aliases": [
+      "Spassky"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Mikhail Botvinnik",
+     "tier": "queen",
+     "count": 12800,
+     "aliases": [
+      "Botvinnik"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Max Euwe",
+     "tier": "queen",
+     "count": 9400,
+     "aliases": [
+      "Euwe"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Wilhelm Steinitz",
+     "tier": "queen",
+     "count": 7100,
+     "aliases": [
+      "Steinitz"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Vasily Smyslov",
+     "tier": "queen",
+     "count": 5300,
+     "aliases": [
+      "Smyslov"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Ding Liren",
+     "tier": "king",
+     "count": 4100,
+     "aliases": [
+      "Ding"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Gukesh Dommaraju",
+     "tier": "king",
+     "count": 3300,
+     "aliases": [
+      "Gukesh",
+      "D Gukesh",
+      "Dommaraju Gukesh"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "champ-beat",
+   "category": "champion",
+   "text": "Name a player who beat a reigning world champion in a title match.",
+   "answers": [
+    {
+     "display": "Bobby Fischer",
+     "tier": "pawn",
+     "count": 61200,
+     "aliases": [
+      "Fischer"
+     ],
+     "note": "Spassky, 1972"
+    },
+    {
+     "display": "Garry Kasparov",
+     "tier": "pawn",
+     "count": 58900,
+     "aliases": [
+      "Kasparov"
+     ],
+     "note": "Karpov, 1985"
+    },
+    {
+     "display": "Magnus Carlsen",
+     "tier": "knight",
+     "count": 48300,
+     "aliases": [
+      "Carlsen"
+     ],
+     "note": "Anand, 2013"
+    },
+    {
+     "display": "Vladimir Kramnik",
+     "tier": "knight",
+     "count": 32700,
+     "aliases": [
+      "Kramnik"
+     ],
+     "note": "Kasparov, 2000"
+    },
+    {
+     "display": "Alexander Alekhine",
+     "tier": "knight",
+     "count": 21400,
+     "aliases": [
+      "Alekhine"
+     ],
+     "note": "Capablanca, 1927"
+    },
+    {
+     "display": "Jos├® Ra├║l Capablanca",
+     "tier": "bishop",
+     "count": 11200,
+     "aliases": [
+      "Capablanca"
+     ],
+     "note": "Lasker, 1921"
+    },
+    {
+     "display": "Max Euwe",
+     "tier": "bishop",
+     "count": 13200,
+     "aliases": [
+      "Euwe"
+     ],
+     "note": "Alekhine, 1935"
+    },
+    {
+     "display": "Vasily Smyslov",
+     "tier": "rook",
+     "count": 9800,
+     "aliases": [
+      "Smyslov"
+     ],
+     "note": "Botvinnik, 1957"
+    },
+    {
+     "display": "Mikhail Tal",
+     "tier": "rook",
+     "count": 8700,
+     "aliases": [
+      "Tal"
+     ],
+     "note": "Botvinnik, 1960"
+    },
+    {
+     "display": "Tigran Petrosian",
+     "tier": "rook",
+     "count": 7600,
+     "aliases": [
+      "Petrosian"
+     ],
+     "note": "Botvinnik, 1963"
+    },
+    {
+     "display": "Boris Spassky",
+     "tier": "queen",
+     "count": 6900,
+     "aliases": [
+      "Spassky"
+     ],
+     "note": "Petrosian, 1969"
+    },
+    {
+     "display": "Ding Liren",
+     "tier": "queen",
+     "count": 3800,
+     "aliases": [
+      "Ding"
+     ],
+     "note": "Nepomniachtchi, 2023"
+    },
+    {
+     "display": "Gukesh Dommaraju",
+     "tier": "queen",
+     "count": 3100,
+     "aliases": [
+      "Gukesh"
+     ],
+     "note": "Ding, 2024"
+    },
+    {
+     "display": "Emanuel Lasker",
+     "tier": "king",
+     "count": 2900,
+     "aliases": [
+      "Lasker"
+     ],
+     "note": "Steinitz, 1894"
+    },
+    {
+     "display": "Wilhelm Steinitz",
+     "tier": "king",
+     "count": 2100,
+     "aliases": [
+      "Steinitz"
+     ],
+     "note": "Zukertort, 1886"
+    }
+   ]
+  },
+  {
+   "id": "champ-21",
+   "category": "champion",
+   "text": "Name a world chess champion from the 21st century.",
+   "answers": [
+    {
+     "display": "Magnus Carlsen",
+     "tier": "pawn",
+     "count": 78200,
+     "aliases": [
+      "Carlsen"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Viswanathan Anand",
+     "tier": "knight",
+     "count": 45100,
+     "aliases": [
+      "Anand"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Vladimir Kramnik",
+     "tier": "bishop",
+     "count": 38400,
+     "aliases": [
+      "Kramnik"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Garry Kasparov",
+     "tier": "rook",
+     "count": 25400,
+     "aliases": [
+      "Kasparov"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Ding Liren",
+     "tier": "queen",
+     "count": 19300,
+     "aliases": [
+      "Ding"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Gukesh Dommaraju",
+     "tier": "king",
+     "count": 16700,
+     "aliases": [
+      "Gukesh"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "champ-young",
+   "category": "champion",
+   "text": "Name a player who became world champion before turning 24.",
+   "answers": [
+    {
+     "display": "Garry Kasparov",
+     "tier": "pawn",
+     "count": 41200,
+     "aliases": [
+      "Kasparov"
+     ],
+     "note": "22"
+    },
+    {
+     "display": "Magnus Carlsen",
+     "tier": "bishop",
+     "count": 39600,
+     "aliases": [
+      "Carlsen"
+     ],
+     "note": "22"
+    },
+    {
+     "display": "Mikhail Tal",
+     "tier": "rook",
+     "count": 22700,
+     "aliases": [
+      "Tal"
+     ],
+     "note": "23"
+    },
+    {
+     "display": "Gukesh Dommaraju",
+     "tier": "king",
+     "count": 11800,
+     "aliases": [
+      "Gukesh"
+     ],
+     "note": "18"
+    }
+   ]
+  },
+  {
+   "id": "champ-long",
+   "category": "champion",
+   "text": "Name a world champion who reigned for more than 10 years.",
+   "answers": [
+    {
+     "display": "Garry Kasparov",
+     "tier": "pawn",
+     "count": 35200,
+     "aliases": [
+      "Kasparov"
+     ],
+     "note": "15 years"
+    },
+    {
+     "display": "Emanuel Lasker",
+     "tier": "knight",
+     "count": 27400,
+     "aliases": [
+      "Lasker"
+     ],
+     "note": "27 years"
+    },
+    {
+     "display": "Alexander Alekhine",
+     "tier": "rook",
+     "count": 14300,
+     "aliases": [
+      "Alekhine"
+     ],
+     "note": "17 years"
+    },
+    {
+     "display": "Anatoly Karpov",
+     "tier": "queen",
+     "count": 12600,
+     "aliases": [
+      "Karpov"
+     ],
+     "note": "16 years across two reigns"
+    },
+    {
+     "display": "Mikhail Botvinnik",
+     "tier": "king",
+     "count": 9100,
+     "aliases": [
+      "Botvinnik"
+     ],
+     "note": "13 years across three reigns"
+    }
+   ]
+  }
+ ],
+ "country": [
+  {
+   "id": "country-champ",
+   "category": "country",
+   "text": "Name a country that has produced a world chess champion.",
+   "answers": [
+    {
+     "display": "Russia",
+     "tier": "pawn",
+     "count": 68200,
+     "aliases": [
+      "USSR",
+      "Soviet Union",
+      "Russian Federation"
+     ],
+     "note": ""
+    },
+    {
+     "display": "United States",
+     "tier": "knight",
+     "count": 44800,
+     "aliases": [
+      "USA",
+      "US",
+      "America"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Norway",
+     "tier": "knight",
+     "count": 43100,
+     "aliases": [
+      "Norge"
+     ],
+     "note": ""
+    },
+    {
+     "display": "India",
+     "tier": "bishop",
+     "count": 31400,
+     "aliases": [
+      "Bharat"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Cuba",
+     "tier": "bishop",
+     "count": 27300,
+     "aliases": [
+      "Republic of Cuba"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Germany",
+     "tier": "rook",
+     "count": 23600,
+     "aliases": [
+      "Deutschland"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Netherlands",
+     "tier": "rook",
+     "count": 21800,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "note": ""
+    },
+    {
+     "display": "China",
+     "tier": "queen",
+     "count": 16400,
+     "aliases": [
+      "PRC"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Latvia",
+     "tier": "queen",
+     "count": 8900,
+     "aliases": [
+      "Latvija"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Georgia",
+     "tier": "king",
+     "count": 7600,
+     "aliases": [
+      "Sakartvelo"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "country-india",
+   "category": "country",
+   "text": "Name a grandmaster from India.",
+   "answers": [
+    {
+     "display": "Viswanathan Anand",
+     "tier": "pawn",
+     "count": 52300,
+     "aliases": [
+      "Anand"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Gukesh Dommaraju",
+     "tier": "knight",
+     "count": 28100,
+     "aliases": [
+      "Gukesh"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Rameshbabu Praggnanandhaa",
+     "tier": "knight",
+     "count": 24600,
+     "aliases": [
+      "Praggnanandhaa",
+      "Pragg"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Arjun Erigaisi",
+     "tier": "bishop",
+     "count": 18700,
+     "aliases": [
+      "Arjun"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Koneru Humpy",
+     "tier": "bishop",
+     "count": 13600,
+     "aliases": [
+      "Humpy"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Vidit Gujrathi",
+     "tier": "rook",
+     "count": 11200,
+     "aliases": [
+      "Vidit"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Pentala Harikrishna",
+     "tier": "rook",
+     "count": 9400,
+     "aliases": [
+      "Harikrishna"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Nihal Sarin",
+     "tier": "queen",
+     "count": 8800,
+     "aliases": [
+      "Nihal"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Dronavalli Harika",
+     "tier": "queen",
+     "count": 4100,
+     "aliases": [
+      "Harika"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Krishnan Sasikiran",
+     "tier": "king",
+     "count": 3600,
+     "aliases": [
+      "Sasikiran"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "country-usa",
+   "category": "country",
+   "text": "Name a grandmaster from the United States.",
+   "answers": [
+    {
+     "display": "Hikaru Nakamura",
+     "tier": "pawn",
+     "count": 49800,
+     "aliases": [
+      "Nakamura",
+      "Hikaru"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Fabiano Caruana",
+     "tier": "knight",
+     "count": 47300,
+     "aliases": [
+      "Caruana"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Wesley So",
+     "tier": "knight",
+     "count": 31200,
+     "aliases": [
+      "So"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Levon Aronian",
+     "tier": "bishop",
+     "count": 27400,
+     "aliases": [
+      "Aronian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Hans Niemann",
+     "tier": "bishop",
+     "count": 17200,
+     "aliases": [
+      "Niemann"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Leinier Dom├¡nguez",
+     "tier": "rook",
+     "count": 15800,
+     "aliases": [
+      "Dominguez",
+      "Leinier"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Sam Shankland",
+     "tier": "rook",
+     "count": 14100,
+     "aliases": [
+      "Shankland"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Ray Robson",
+     "tier": "queen",
+     "count": 8900,
+     "aliases": [
+      "Robson"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Sam Sevian",
+     "tier": "queen",
+     "count": 8100,
+     "aliases": [
+      "Sevian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Gata Kamsky",
+     "tier": "king",
+     "count": 7300,
+     "aliases": [
+      "Kamsky"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "country-norway",
+   "category": "country",
+   "text": "Name a grandmaster from Norway.",
+   "answers": [
+    {
+     "display": "Magnus Carlsen",
+     "tier": "pawn",
+     "count": 61100,
+     "aliases": [
+      "Carlsen"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Simen Agdestein",
+     "tier": "knight",
+     "count": 14300,
+     "aliases": [
+      "Agdestein"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Aryan Tari",
+     "tier": "bishop",
+     "count": 8200,
+     "aliases": [
+      "Tari"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Jon Ludvig Hammer",
+     "tier": "rook",
+     "count": 6400,
+     "aliases": [
+      "Hammer"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Johan-Sebastian Christiansen",
+     "tier": "rook",
+     "count": 2600,
+     "aliases": [
+      "Christiansen"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Frode Urkedal",
+     "tier": "queen",
+     "count": 2100,
+     "aliases": [
+      "Urkedal"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Kjetil Lie",
+     "tier": "king",
+     "count": 1700,
+     "aliases": [
+      "Lie"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "country-armenia",
+   "category": "country",
+   "text": "Name a grandmaster from Armenia.",
+   "answers": [
+    {
+     "display": "Levon Aronian",
+     "tier": "pawn",
+     "count": 33400,
+     "aliases": [
+      "Aronian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Vladimir Akopian",
+     "tier": "knight",
+     "count": 9100,
+     "aliases": [
+      "Akopian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Gabriel Sargissian",
+     "tier": "bishop",
+     "count": 8700,
+     "aliases": [
+      "Sargissian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Sergei Movsesian",
+     "tier": "rook",
+     "count": 7600,
+     "aliases": [
+      "Movsesian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Rafael Vaganian",
+     "tier": "queen",
+     "count": 3900,
+     "aliases": [
+      "Vaganian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Smbat Lputian",
+     "tier": "king",
+     "count": 3200,
+     "aliases": [
+      "Lputian"
+     ],
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "opening": [
+  {
+   "id": "opening-name",
+   "category": "opening",
+   "text": "Name a chess opening.",
+   "answers": [
+    {
+     "display": "Sicilian Defense",
+     "tier": "pawn",
+     "count": 76400,
+     "aliases": [
+      "Sicilian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Italian Game",
+     "tier": "pawn",
+     "count": 71200,
+     "aliases": [
+      "Italian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Ruy L├│pez",
+     "tier": "pawn",
+     "count": 65800,
+     "aliases": [
+      "Ruy Lopez",
+      "Spanish Opening",
+      "Spanish Game"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Queen's Gambit",
+     "tier": "knight",
+     "count": 62300,
+     "aliases": [
+      "Queens Gambit"
+     ],
+     "note": ""
+    },
+    {
+     "display": "French Defense",
+     "tier": "knight",
+     "count": 48100,
+     "aliases": [
+      "French"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Caro-Kann Defense",
+     "tier": "knight",
+     "count": 45600,
+     "aliases": [
+      "Caro Kann",
+      "Caro-Kann"
+     ],
+     "note": ""
+    },
+    {
+     "display": "London System",
+     "tier": "knight",
+     "count": 44200,
+     "aliases": [
+      "London"
+     ],
+     "note": ""
+    },
+    {
+     "display": "English Opening",
+     "tier": "bishop",
+     "count": 39700,
+     "aliases": [
+      "English"
+     ],
+     "note": ""
+    },
+    {
+     "display": "King's Indian Defense",
+     "tier": "bishop",
+     "count": 28400,
+     "aliases": [
+      "Kings Indian",
+      "KID",
+      "King's Indian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Nimzo-Indian Defense",
+     "tier": "bishop",
+     "count": 26300,
+     "aliases": [
+      "Nimzo Indian",
+      "Nimzo"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Gr├╝nfeld Defense",
+     "tier": "bishop",
+     "count": 23100,
+     "aliases": [
+      "Grunfeld"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Scotch Opening",
+     "tier": "rook",
+     "count": 21700,
+     "aliases": [
+      "Scotch"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Vienna Game",
+     "tier": "rook",
+     "count": 19800,
+     "aliases": [
+      "Vienna"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Dutch Defense",
+     "tier": "rook",
+     "count": 15400,
+     "aliases": [
+      "Dutch"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Scandinavian Defense",
+     "tier": "rook",
+     "count": 14300,
+     "aliases": [
+      "Scandinavian",
+      "Center Counter"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Pirc Defense",
+     "tier": "queen",
+     "count": 12900,
+     "aliases": [
+      "Pirc"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Alekhine's Defense",
+     "tier": "queen",
+     "count": 11800,
+     "aliases": [
+      "Alekhine Defense",
+      "Alekhine"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Catalan Opening",
+     "tier": "queen",
+     "count": 10700,
+     "aliases": [
+      "Catalan"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Slav Defense",
+     "tier": "queen",
+     "count": 9900,
+     "aliases": [
+      "Slav"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Benoni Defense",
+     "tier": "king",
+     "count": 8700,
+     "aliases": [
+      "Benoni"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Budapest Gambit",
+     "tier": "king",
+     "count": 6100,
+     "aliases": [
+      "Budapest"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Bongcloud Opening",
+     "tier": "king",
+     "count": 8300,
+     "aliases": [
+      "Bongcloud",
+      "Bong Cloud"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "opening-e4",
+   "category": "opening",
+   "text": "Name an opening that begins with 1.e4.",
+   "answers": [
+    {
+     "display": "Italian Game",
+     "tier": "pawn",
+     "count": 58200,
+     "aliases": [
+      "Italian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Ruy L├│pez",
+     "tier": "knight",
+     "count": 54100,
+     "aliases": [
+      "Ruy Lopez",
+      "Spanish"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Sicilian Defense",
+     "tier": "pawn",
+     "count": 62400,
+     "aliases": [
+      "Sicilian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "French Defense",
+     "tier": "knight",
+     "count": 41200,
+     "aliases": [
+      "French"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Caro-Kann Defense",
+     "tier": "bishop",
+     "count": 39700,
+     "aliases": [
+      "Caro Kann"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Scotch Opening",
+     "tier": "bishop",
+     "count": 35400,
+     "aliases": [
+      "Scotch"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Vienna Game",
+     "tier": "rook",
+     "count": 24600,
+     "aliases": [
+      "Vienna"
+     ],
+     "note": ""
+    },
+    {
+     "display": "King's Gambit",
+     "tier": "rook",
+     "count": 22800,
+     "aliases": [
+      "Kings Gambit"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Scandinavian Defense",
+     "tier": "queen",
+     "count": 21100,
+     "aliases": [
+      "Scandinavian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Pirc Defense",
+     "tier": "queen",
+     "count": 14700,
+     "aliases": [
+      "Pirc"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Alekhine's Defense",
+     "tier": "king",
+     "count": 13200,
+     "aliases": [
+      "Alekhine"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Modern Defense",
+     "tier": "king",
+     "count": 11800,
+     "aliases": [
+      "Modern"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "opening-d4",
+   "category": "opening",
+   "text": "Name an opening that begins with 1.d4.",
+   "answers": [
+    {
+     "display": "Queen's Gambit",
+     "tier": "pawn",
+     "count": 60300,
+     "aliases": [
+      "Queens Gambit"
+     ],
+     "note": ""
+    },
+    {
+     "display": "London System",
+     "tier": "pawn",
+     "count": 57100,
+     "aliases": [
+      "London"
+     ],
+     "note": ""
+    },
+    {
+     "display": "King's Indian Defense",
+     "tier": "knight",
+     "count": 38900,
+     "aliases": [
+      "Kings Indian",
+      "KID"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Nimzo-Indian Defense",
+     "tier": "knight",
+     "count": 36700,
+     "aliases": [
+      "Nimzo Indian",
+      "Nimzo"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Gr├╝nfeld Defense",
+     "tier": "bishop",
+     "count": 24800,
+     "aliases": [
+      "Grunfeld"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Catalan Opening",
+     "tier": "bishop",
+     "count": 23100,
+     "aliases": [
+      "Catalan"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Slav Defense",
+     "tier": "rook",
+     "count": 21900,
+     "aliases": [
+      "Slav"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Dutch Defense",
+     "tier": "rook",
+     "count": 15600,
+     "aliases": [
+      "Dutch"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Benoni Defense",
+     "tier": "queen",
+     "count": 13800,
+     "aliases": [
+      "Benoni"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Benko Gambit",
+     "tier": "queen",
+     "count": 12100,
+     "aliases": [
+      "Benko"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Trompowsky Attack",
+     "tier": "king",
+     "count": 6800,
+     "aliases": [
+      "Trompowsky"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Colle System",
+     "tier": "king",
+     "count": 5900,
+     "aliases": [
+      "Colle"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "opening-country",
+   "category": "opening",
+   "text": "Name a chess opening named after a country or region.",
+   "answers": [
+    {
+     "display": "Sicilian Defense",
+     "tier": "pawn",
+     "count": 61200,
+     "aliases": [
+      "Sicilian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "French Defense",
+     "tier": "knight",
+     "count": 42800,
+     "aliases": [
+      "French"
+     ],
+     "note": ""
+    },
+    {
+     "display": "English Opening",
+     "tier": "knight",
+     "count": 39100,
+     "aliases": [
+      "English"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Italian Game",
+     "tier": "pawn",
+     "count": 44800,
+     "aliases": [
+      "Italian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Spanish Opening",
+     "tier": "bishop",
+     "count": 28600,
+     "aliases": [
+      "Ruy Lopez",
+      "Ruy L├│pez"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Scandinavian Defense",
+     "tier": "bishop",
+     "count": 24900,
+     "aliases": [
+      "Scandinavian"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Dutch Defense",
+     "tier": "bishop",
+     "count": 23400,
+     "aliases": [
+      "Dutch"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Indian Defense",
+     "tier": "rook",
+     "count": 15800,
+     "aliases": [
+      "Indian",
+      "King's Indian",
+      "Nimzo-Indian",
+      "King's Indian Defense",
+      "KID"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Russian Game",
+     "tier": "rook",
+     "count": 13200,
+     "aliases": [
+      "Petrov Defense",
+      "Petrov"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Scotch Opening",
+     "tier": "rook",
+     "count": 12100,
+     "aliases": [
+      "Scotch"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Vienna Game",
+     "tier": "queen",
+     "count": 11400,
+     "aliases": [
+      "Vienna"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Budapest Gambit",
+     "tier": "queen",
+     "count": 6600,
+     "aliases": [
+      "Budapest"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Catalan Opening",
+     "tier": "king",
+     "count": 6100,
+     "aliases": [
+      "Catalan"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Polish Opening",
+     "tier": "king",
+     "count": 5200,
+     "aliases": [
+      "Polish"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "opening-person",
+   "category": "opening",
+   "text": "Name a chess opening named after a person.",
+   "answers": [
+    {
+     "display": "Ruy L├│pez",
+     "tier": "pawn",
+     "count": 57400,
+     "aliases": [
+      "Ruy Lopez"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Caro-Kann Defense",
+     "tier": "pawn",
+     "count": 41300,
+     "aliases": [
+      "Caro Kann"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Pirc Defense",
+     "tier": "knight",
+     "count": 34600,
+     "aliases": [
+      "Pirc"
+     ],
+     "note": ""
+    },
+    {
+     "display": "AlekhineÔÇÖs Defense",
+     "tier": "knight",
+     "count": 27800,
+     "aliases": [
+      "Alekhine Defense",
+      "Alekhine"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Nimzo-Indian Defense",
+     "tier": "knight",
+     "count": 26400,
+     "aliases": [
+      "Nimzo Indian",
+      "Nimzo"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Gr├╝nfeld Defense",
+     "tier": "bishop",
+     "count": 23700,
+     "aliases": [
+      "Grunfeld"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Benko Gambit",
+     "tier": "bishop",
+     "count": 15100,
+     "aliases": [
+      "Benko"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Marshall Attack",
+     "tier": "bishop",
+     "count": 13800,
+     "aliases": [
+      "Marshall"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Philidor Defense",
+     "tier": "rook",
+     "count": 12600,
+     "aliases": [
+      "Philidor"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Bird Opening",
+     "tier": "rook",
+     "count": 10400,
+     "aliases": [
+      "Bird"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Trompowsky Attack",
+     "tier": "queen",
+     "count": 6900,
+     "aliases": [
+      "Trompowsky"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Colle System",
+     "tier": "queen",
+     "count": 6100,
+     "aliases": [
+      "Colle"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Chigorin Defense",
+     "tier": "queen",
+     "count": 5400,
+     "aliases": [
+      "Chigorin"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Alapin Variation",
+     "tier": "king",
+     "count": 4900,
+     "aliases": [
+      "Alapin"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Najdorf Variation",
+     "tier": "rook",
+     "count": 11800,
+     "aliases": [
+      "Najdorf"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Winawer Variation",
+     "tier": "king",
+     "count": 4300,
+     "aliases": [
+      "Winawer"
+     ],
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "tactic": [
+  {
+   "id": "tactic-name",
+   "category": "tactic",
+   "text": "Name a chess tactic.",
+   "answers": [
+    {
+     "display": "Fork",
+     "tier": "pawn",
+     "count": 82100,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Pin",
+     "tier": "pawn",
+     "count": 78400,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Sacrifice",
+     "tier": "knight",
+     "count": 51200,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Skewer",
+     "tier": "knight",
+     "count": 46900,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Discovered attack",
+     "tier": "knight",
+     "count": 42100,
+     "aliases": [
+      "Discovered check"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Double check",
+     "tier": "knight",
+     "count": 39700,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Zugzwang",
+     "tier": "bishop",
+     "count": 27400,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Deflection",
+     "tier": "bishop",
+     "count": 24300,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Decoy",
+     "tier": "bishop",
+     "count": 22800,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Zwischenzug",
+     "tier": "rook",
+     "count": 21100,
+     "aliases": [
+      "In-between move",
+      "Intermediate move"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Smothered mate",
+     "tier": "rook",
+     "count": 13400,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Back-rank mate",
+     "tier": "rook",
+     "count": 12600,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Windmill",
+     "tier": "queen",
+     "count": 11800,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Greek gift",
+     "tier": "queen",
+     "count": 9800,
+     "aliases": [
+      "Greek gift sacrifice"
+     ],
+     "note": ""
+    },
+    {
+     "display": "X-ray",
+     "tier": "queen",
+     "count": 8700,
+     "aliases": [
+      "X-ray attack"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Overloading",
+     "tier": "queen",
+     "count": 5400,
+     "aliases": [
+      "Overload"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Interference",
+     "tier": "king",
+     "count": 4300,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Desperado",
+     "tier": "king",
+     "count": 3900,
+     "aliases": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "tactic-mate",
+   "category": "tactic",
+   "text": "Name a checkmating pattern.",
+   "answers": [
+    {
+     "display": "Scholar's mate",
+     "tier": "pawn",
+     "count": 61200,
+     "aliases": [
+      "Scholars mate",
+      "Scholar mate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Fool's mate",
+     "tier": "pawn",
+     "count": 45800,
+     "aliases": [
+      "Fools mate",
+      "Fool mate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Back-rank mate",
+     "tier": "knight",
+     "count": 39100,
+     "aliases": [
+      "Back rank mate",
+      "Back-rank checkmate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Smothered mate",
+     "tier": "knight",
+     "count": 28600,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "L├®gal's mate",
+     "tier": "bishop",
+     "count": 19700,
+     "aliases": [
+      "Legals mate",
+      "Legal mate",
+      "LegalÔÇÖs mate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "AnastasiaÔÇÖs mate",
+     "tier": "bishop",
+     "count": 11400,
+     "aliases": [
+      "Anastasias mate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Arabian mate",
+     "tier": "rook",
+     "count": 10200,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Boden's mate",
+     "tier": "rook",
+     "count": 8600,
+     "aliases": [
+      "Bodens mate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Opera mate",
+     "tier": "rook",
+     "count": 6900,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "GrecoÔÇÖs mate",
+     "tier": "queen",
+     "count": 4800,
+     "aliases": [
+      "Grecos mate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Damiano's mate",
+     "tier": "queen",
+     "count": 4100,
+     "aliases": [
+      "Damianos mate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Lolli's mate",
+     "tier": "king",
+     "count": 3600,
+     "aliases": [
+      "Lollis mate"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Epaulette mate",
+     "tier": "king",
+     "count": 3200,
+     "aliases": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "tactic-material",
+   "category": "tactic",
+   "text": "Name a way to win material.",
+   "answers": [
+    {
+     "display": "Fork",
+     "tier": "pawn",
+     "count": 76300,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Pin",
+     "tier": "pawn",
+     "count": 72100,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Skewer",
+     "tier": "knight",
+     "count": 44600,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Discovered attack",
+     "tier": "knight",
+     "count": 38900,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Double attack",
+     "tier": "bishop",
+     "count": 36700,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Removing the defender",
+     "tier": "bishop",
+     "count": 25100,
+     "aliases": [
+      "Remove the defender"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Overloading",
+     "tier": "rook",
+     "count": 23400,
+     "aliases": [
+      "Overload"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Deflection",
+     "tier": "rook",
+     "count": 21600,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Decoy",
+     "tier": "rook",
+     "count": 20300,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Zwischenzug",
+     "tier": "queen",
+     "count": 13700,
+     "aliases": [
+      "In-between move"
+     ],
+     "note": ""
+    },
+    {
+     "display": "X-ray",
+     "tier": "queen",
+     "count": 11900,
+     "aliases": [
+      "X-ray attack"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Trap",
+     "tier": "king",
+     "count": 10800,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Promotion",
+     "tier": "king",
+     "count": 9600,
+     "aliases": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "tactic-illegal",
+   "category": "tactic",
+   "text": "Name an illegal move in chess.",
+   "answers": [
+    {
+     "display": "Moving into check",
+     "tier": "pawn",
+     "count": 58200,
+     "aliases": [
+      "Leaving your king in check"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Moving a pawn backwards",
+     "tier": "pawn",
+     "count": 37100,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Moving a knight in a straight line",
+     "tier": "knight",
+     "count": 34100,
+     "aliases": [
+      "Moving a knight like a bishop"
+     ],
+     "note": ""
+    },
+    {
+     "display": "Castling through check",
+     "tier": "knight",
+     "count": 34200,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Castling out of check",
+     "tier": "bishop",
+     "count": 31800,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Promoting a pawn to a king",
+     "tier": "bishop",
+     "count": 26400,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Castling after the king has moved",
+     "tier": "rook",
+     "count": 24600,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Castling after the rook has moved",
+     "tier": "rook",
+     "count": 22800,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Capturing your own piece",
+     "tier": "queen",
+     "count": 21900,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Making two moves in a row",
+     "tier": "queen",
+     "count": 19400,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Moving the king two squares without castling",
+     "tier": "king",
+     "count": 11200,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "En passant at the wrong time",
+     "tier": "king",
+     "count": 9800,
+     "aliases": [],
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "piece": [
+  {
+   "id": "piece-promote",
+   "category": "piece",
+   "text": "Name a piece a pawn can promote to.",
+   "answers": [
+    {
+     "display": "Queen",
+     "tier": "pawn",
+     "count": 91200,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Knight",
+     "tier": "bishop",
+     "count": 48700,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Rook",
+     "tier": "rook",
+     "count": 27600,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Bishop",
+     "tier": "king",
+     "count": 15400,
+     "aliases": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "piece-diagonal",
+   "category": "piece",
+   "text": "Name a piece that can move diagonally.",
+   "answers": [
+    {
+     "display": "Bishop",
+     "tier": "pawn",
+     "count": 74300,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Queen",
+     "tier": "bishop",
+     "count": 71800,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "King",
+     "tier": "rook",
+     "count": 41200,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Pawn",
+     "tier": "king",
+     "count": 23700,
+     "aliases": [],
+     "note": "Pawns capture diagonally."
+    }
+   ]
+  },
+  {
+   "id": "piece-backrank",
+   "category": "piece",
+   "text": "Name a piece that starts on the back rank.",
+   "answers": [
+    {
+     "display": "King",
+     "tier": "pawn",
+     "count": 68100,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Queen",
+     "tier": "knight",
+     "count": 66400,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Rook",
+     "tier": "rook",
+     "count": 39800,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Bishop",
+     "tier": "queen",
+     "count": 37100,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Knight",
+     "tier": "king",
+     "count": 24500,
+     "aliases": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "piece-jump",
+   "category": "piece",
+   "text": "Name a piece that can jump over other pieces.",
+   "answers": [
+    {
+     "display": "Knight",
+     "tier": "pawn",
+     "count": 89100,
+     "aliases": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "piece-value",
+   "category": "piece",
+   "text": "Name a piece worth more than a knight in standard material values.",
+   "answers": [
+    {
+     "display": "Queen",
+     "tier": "pawn",
+     "count": 78400,
+     "aliases": [],
+     "note": ""
+    },
+    {
+     "display": "Rook",
+     "tier": "king",
+     "count": 41200,
+     "aliases": [],
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "bestmove": [
+  {
+   "id": "bm-scholar",
+   "category": "bestmove",
+   "text": "White to move. Mate in one.",
+   "answers": [
+    {
+     "display": "Qxf7#",
+     "tier": "bishop",
+     "count": null,
+     "aliases": [
+      "Qxf7",
+      "Qf7",
+      "Qf7#",
+      "Qxf7mate",
+      "queen takes f7",
+      "queen to f7",
+      "h5f7"
+     ],
+     "note": "ScholarÔÇÖs mate."
+    }
+   ],
+   "kind": "board",
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4"
+  },
+  {
+   "id": "bm-opera",
+   "category": "bestmove",
+   "text": "White to move. Mate in one.",
+   "answers": [
+    {
+     "display": "Rd8#",
+     "tier": "queen",
+     "count": null,
+     "aliases": [
+      "Rd8",
+      "rook d8",
+      "rook to d8",
+      "d1d8"
+     ],
+     "note": "The Opera Game, Morphy 1858."
+    }
+   ],
+   "kind": "board",
+   "fen": "1n2kb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 w k - 0 17"
+  },
+  {
+   "id": "bm-smother",
+   "category": "bestmove",
+   "text": "Black to move. Mate in one.",
+   "answers": [
+    {
+     "display": "Nf3#",
+     "tier": "queen",
+     "count": null,
+     "aliases": [
+      "Nf3",
+      "knight f3",
+      "knight to f3",
+      "d4f3"
+     ],
+     "note": "Blackburne Shilling Gambit."
+    }
+   ],
+   "kind": "board",
+   "fen": "r1b1kbnr/pppp1Npp/8/8/3nq3/8/PPPPBP1P/RNBQKR2 b Qkq - 1 7"
+  },
+  {
+   "id": "bm-backrank",
+   "category": "bestmove",
+   "text": "White to move. Mate in one.",
+   "answers": [
+    {
+     "display": "Re8#",
+     "tier": "bishop",
+     "count": null,
+     "aliases": [
+      "Re8",
+      "rook e8",
+      "rook to e8",
+      "e1e8"
+     ],
+     "note": "The classic back-rank mate."
+    }
+   ],
+   "kind": "board",
+   "fen": "6k1/5ppp/8/8/8/8/5PPP/4R1K1 w - - 0 1"
+  },
+  {
+   "id": "bm-fork",
+   "category": "bestmove",
+   "text": "White to move. Win the rook.",
+   "answers": [
+    {
+     "display": "Nc7+",
+     "tier": "bishop",
+     "count": null,
+     "aliases": [
+      "Nc7",
+      "knight c7",
+      "knight to c7",
+      "b5c7"
+     ],
+     "note": "A knight fork on the king and rook."
+    }
+   ],
+   "kind": "board",
+   "fen": "k3r3/8/8/1N6/8/8/8/6K1 w - - 0 1"
+  },
+  {
+   "id": "bm-arabian",
+   "category": "bestmove",
+   "text": "White to move. Mate in one.",
+   "answers": [
+    {
+     "display": "Rh1#",
+     "tier": "rook",
+     "count": null,
+     "aliases": [
+      "Rh1",
+      "rook h1",
+      "rook to h1",
+      "a1h1"
+     ],
+     "note": "Arabian mate: rook and knight at the edge."
+    }
+   ],
+   "kind": "board",
+   "fen": "7k/6p1/5N2/8/8/8/6K1/R7 w - - 0 1"
+  }
+ ],
+ "history": [
+  {
+   "id": "history-year",
+   "category": "history",
+   "text": "Name a year in which a World Chess Championship match was played.",
+   "answers": [
+    {
+     "display": "1972",
+     "tier": "pawn",
+     "count": 61200,
+     "aliases": [],
+     "note": "FischerÔÇôSpassky"
+    },
+    {
+     "display": "2023",
+     "tier": "pawn",
+     "count": 42100,
+     "aliases": [],
+     "note": "DingÔÇôNepomniachtchi"
+    },
+    {
+     "display": "2024",
+     "tier": "pawn",
+     "count": 39800,
+     "aliases": [],
+     "note": "GukeshÔÇôDing"
+    },
+    {
+     "display": "1985",
+     "tier": "pawn",
+     "count": 38600,
+     "aliases": [],
+     "note": "KasparovÔÇôKarpov"
+    },
+    {
+     "display": "2013",
+     "tier": "knight",
+     "count": 36400,
+     "aliases": [],
+     "note": "CarlsenÔÇôAnand"
+    },
+    {
+     "display": "2000",
+     "tier": "knight",
+     "count": 27100,
+     "aliases": [],
+     "note": "KramnikÔÇôKasparov"
+    },
+    {
+     "display": "1997",
+     "tier": "knight",
+     "count": 25800,
+     "aliases": [],
+     "note": "KasparovÔÇôAnand"
+    },
+    {
+     "display": "2016",
+     "tier": "knight",
+     "count": 23100,
+     "aliases": [],
+     "note": "CarlsenÔÇôKarjakin"
+    },
+    {
+     "display": "2021",
+     "tier": "knight",
+     "count": 22400,
+     "aliases": [],
+     "note": "CarlsenÔÇôNepomniachtchi"
+    },
+    {
+     "display": "1927",
+     "tier": "knight",
+     "count": 21400,
+     "aliases": [],
+     "note": "AlekhineÔÇôCapablanca"
+    },
+    {
+     "display": "1886",
+     "tier": "bishop",
+     "count": 12400,
+     "aliases": [],
+     "note": "SteinitzÔÇôZukertort"
+    },
+    {
+     "display": "1935",
+     "tier": "bishop",
+     "count": 11200,
+     "aliases": [],
+     "note": "EuweÔÇôAlekhine"
+    },
+    {
+     "display": "1948",
+     "tier": "bishop",
+     "count": 9800,
+     "aliases": [],
+     "note": "Botvinnik wins the title tournament"
+    },
+    {
+     "display": "1957",
+     "tier": "bishop",
+     "count": 8700,
+     "aliases": [],
+     "note": "SmyslovÔÇôBotvinnik"
+    },
+    {
+     "display": "1960",
+     "tier": "bishop",
+     "count": 8100,
+     "aliases": [],
+     "note": "TalÔÇôBotvinnik"
+    },
+    {
+     "display": "1963",
+     "tier": "bishop",
+     "count": 7600,
+     "aliases": [],
+     "note": "PetrosianÔÇôBotvinnik"
+    },
+    {
+     "display": "1969",
+     "tier": "rook",
+     "count": 7100,
+     "aliases": [],
+     "note": "SpasskyÔÇôPetrosian"
+    },
+    {
+     "display": "1978",
+     "tier": "rook",
+     "count": 6900,
+     "aliases": [],
+     "note": "KarpovÔÇôKorchnoi"
+    },
+    {
+     "display": "1990",
+     "tier": "rook",
+     "count": 6600,
+     "aliases": [],
+     "note": "KasparovÔÇôKarpov"
+    },
+    {
+     "display": "2006",
+     "tier": "rook",
+     "count": 6200,
+     "aliases": [],
+     "note": "KramnikÔÇôTopalov"
+    },
+    {
+     "display": "1975",
+     "tier": "rook",
+     "count": 5400,
+     "aliases": [],
+     "note": "Karpov awarded the title"
+    },
+    {
+     "display": "1894",
+     "tier": "rook",
+     "count": 4800,
+     "aliases": [],
+     "note": "LaskerÔÇôSteinitz"
+    },
+    {
+     "display": "1921",
+     "tier": "queen",
+     "count": 4300,
+     "aliases": [],
+     "note": "CapablancaÔÇôLasker"
+    },
+    {
+     "display": "1937",
+     "tier": "queen",
+     "count": 3900,
+     "aliases": [],
+     "note": "AlekhineÔÇôEuwe"
+    },
+    {
+     "display": "1958",
+     "tier": "queen",
+     "count": 3600,
+     "aliases": [],
+     "note": "BotvinnikÔÇôSmyslov"
+    },
+    {
+     "display": "1961",
+     "tier": "queen",
+     "count": 3200,
+     "aliases": [],
+     "note": "BotvinnikÔÇôTal"
+    },
+    {
+     "display": "2007",
+     "tier": "queen",
+     "count": 2900,
+     "aliases": [],
+     "note": "Anand wins the title tournament"
+    },
+    {
+     "display": "2008",
+     "tier": "queen",
+     "count": 2800,
+     "aliases": [],
+     "note": "AnandÔÇôKramnik"
+    },
+    {
+     "display": "2010",
+     "tier": "king",
+     "count": 2600,
+     "aliases": [],
+     "note": "AnandÔÇôTopalov"
+    },
+    {
+     "display": "2012",
+     "tier": "king",
+     "count": 2400,
+     "aliases": [],
+     "note": "AnandÔÇôGelfand"
+    },
+    {
+     "display": "2014",
+     "tier": "king",
+     "count": 2300,
+     "aliases": [],
+     "note": "CarlsenÔÇôAnand"
+    },
+    {
+     "display": "2018",
+     "tier": "king",
+     "count": 2200,
+     "aliases": [],
+     "note": "CarlsenÔÇôCaruana"
+    }
+   ]
+  },
+  {
+   "id": "history-1800",
+   "category": "history",
+   "text": "Name a world champion born in the 1800s.",
+   "answers": [
+    {
+     "display": "Jos├® Ra├║l Capablanca",
+     "tier": "pawn",
+     "count": 31200,
+     "aliases": [
+      "Capablanca"
+     ],
+     "note": "1888"
+    },
+    {
+     "display": "Emanuel Lasker",
+     "tier": "rook",
+     "count": 23600,
+     "aliases": [
+      "Lasker"
+     ],
+     "note": "1868"
+    },
+    {
+     "display": "Alexander Alekhine",
+     "tier": "bishop",
+     "count": 24800,
+     "aliases": [
+      "Alekhine"
+     ],
+     "note": "1892"
+    },
+    {
+     "display": "Wilhelm Steinitz",
+     "tier": "king",
+     "count": 21400,
+     "aliases": [
+      "Steinitz"
+     ],
+     "note": "1836"
+    }
+   ]
+  },
+  {
+   "id": "history-1972",
+   "category": "history",
+   "text": "Who did Bobby Fischer defeat in 1972?",
+   "answers": [
+    {
+     "display": "Boris Spassky",
+     "tier": "rook",
+     "count": 28100,
+     "aliases": [
+      "Spassky"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "history-2013",
+   "category": "history",
+   "text": "Who did Magnus Carlsen defeat in 2013?",
+   "answers": [
+    {
+     "display": "Viswanathan Anand",
+     "tier": "bishop",
+     "count": 33400,
+     "aliases": [
+      "Anand"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "history-2024",
+   "category": "history",
+   "text": "Who did Gukesh defeat in 2024?",
+   "answers": [
+    {
+     "display": "Ding Liren",
+     "tier": "rook",
+     "count": 24600,
+     "aliases": [
+      "Ding"
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "history-2000",
+   "category": "history",
+   "text": "Who did Vladimir Kramnik defeat in 2000?",
+   "answers": [
+    {
+     "display": "Garry Kasparov",
+     "tier": "queen",
+     "count": 14300,
+     "aliases": [
+      "Kasparov"
+     ],
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
