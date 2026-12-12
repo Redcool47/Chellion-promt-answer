@@ -21,7 +21,8 @@
      "count": 86300,
      "aliases": [
       "Kasparov",
-      "Gary Kasparov"
+      "Gary Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -31,7 +32,8 @@
      "count": 74800,
      "aliases": [
       "Fischer",
-      "Robert Fischer"
+      "Robert Fischer",
+      "Bobby"
      ],
      "note": ""
     },
@@ -40,7 +42,8 @@
      "tier": "knight",
      "count": 54200,
      "aliases": [
-      "Karpov"
+      "Karpov",
+      "Anatoly"
      ],
      "note": ""
     },
@@ -50,7 +53,8 @@
      "count": 51600,
      "aliases": [
       "Tal",
-      "Mihails Tals"
+      "Mihails Tals",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -70,7 +74,8 @@
      "count": 38900,
      "aliases": [
       "Anand",
-      "Vishy Anand"
+      "Vishy Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -79,7 +84,8 @@
      "tier": "bishop",
      "count": 32400,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -88,7 +94,8 @@
      "tier": "bishop",
      "count": 27600,
      "aliases": [
-      "Alekhine"
+      "Alekhine",
+      "Alexander"
      ],
      "note": ""
     },
@@ -97,7 +104,8 @@
      "tier": "rook",
      "count": 22100,
      "aliases": [
-      "Lasker"
+      "Lasker",
+      "Emanuel"
      ],
      "note": ""
     },
@@ -106,7 +114,8 @@
      "tier": "rook",
      "count": 17600,
      "aliases": [
-      "Petrosian"
+      "Petrosian",
+      "Tigran"
      ],
      "note": ""
     },
@@ -115,7 +124,8 @@
      "tier": "rook",
      "count": 15900,
      "aliases": [
-      "Spassky"
+      "Spassky",
+      "Boris"
      ],
      "note": ""
     },
@@ -133,7 +143,8 @@
      "tier": "queen",
      "count": 9400,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": ""
     },
@@ -142,7 +153,8 @@
      "tier": "queen",
      "count": 7100,
      "aliases": [
-      "Steinitz"
+      "Steinitz",
+      "Wilhelm"
      ],
      "note": ""
     },
@@ -151,7 +163,8 @@
      "tier": "queen",
      "count": 5300,
      "aliases": [
-      "Smyslov"
+      "Smyslov",
+      "Vasily"
      ],
      "note": ""
     },
@@ -160,7 +173,8 @@
      "tier": "king",
      "count": 4100,
      "aliases": [
-      "Ding"
+      "Ding",
+      "Liren"
      ],
      "note": ""
     },
@@ -171,7 +185,8 @@
      "aliases": [
       "Gukesh",
       "D Gukesh",
-      "Dommaraju Gukesh"
+      "Dommaraju Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     }
@@ -187,7 +202,8 @@
      "tier": "pawn",
      "count": 61200,
      "aliases": [
-      "Fischer"
+      "Fischer",
+      "Bobby"
      ],
      "note": "Spassky, 1972"
     },
@@ -196,7 +212,8 @@
      "tier": "pawn",
      "count": 58900,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": "Karpov, 1985"
     },
@@ -205,7 +222,8 @@
      "tier": "knight",
      "count": 48300,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": "Anand, 2013"
     },
@@ -214,7 +232,8 @@
      "tier": "knight",
      "count": 32700,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": "Kasparov, 2000"
     },
@@ -223,7 +242,8 @@
      "tier": "knight",
      "count": 21400,
      "aliases": [
-      "Alekhine"
+      "Alekhine",
+      "Alexander"
      ],
      "note": "Capablanca, 1927"
     },
@@ -241,7 +261,8 @@
      "tier": "bishop",
      "count": 13200,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": "Alekhine, 1935"
     },
@@ -250,7 +271,8 @@
      "tier": "bishop",
      "count": 11800,
      "aliases": [
-      "Botvinnik"
+      "Botvinnik",
+      "Mikhail"
      ],
      "note": "Smyslov, 1958 · Tal, 1961"
     },
@@ -259,7 +281,8 @@
      "tier": "rook",
      "count": 9800,
      "aliases": [
-      "Smyslov"
+      "Smyslov",
+      "Vasily"
      ],
      "note": "Botvinnik, 1957"
     },
@@ -277,7 +300,8 @@
      "tier": "queen",
      "count": 7600,
      "aliases": [
-      "Petrosian"
+      "Petrosian",
+      "Tigran"
      ],
      "note": "Botvinnik, 1963"
     },
@@ -286,7 +310,8 @@
      "tier": "queen",
      "count": 6900,
      "aliases": [
-      "Spassky"
+      "Spassky",
+      "Boris"
      ],
      "note": "Petrosian, 1969"
     },
@@ -295,7 +320,8 @@
      "tier": "queen",
      "count": 3800,
      "aliases": [
-      "Ding"
+      "Ding",
+      "Liren"
      ],
      "note": "Nepomniachtchi, 2023"
     },
@@ -304,7 +330,8 @@
      "tier": "king",
      "count": 3100,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": "Ding, 2024"
     },
@@ -313,7 +340,8 @@
      "tier": "king",
      "count": 2900,
      "aliases": [
-      "Lasker"
+      "Lasker",
+      "Emanuel"
      ],
      "note": "Steinitz, 1894"
     }
@@ -329,7 +357,8 @@
      "tier": "pawn",
      "count": 78200,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": ""
     },
@@ -338,7 +367,8 @@
      "tier": "knight",
      "count": 45100,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -347,7 +377,8 @@
      "tier": "rook",
      "count": 38400,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -356,7 +387,8 @@
      "tier": "queen",
      "count": 19300,
      "aliases": [
-      "Ding"
+      "Ding",
+      "Liren"
      ],
      "note": ""
     },
@@ -365,7 +397,8 @@
      "tier": "king",
      "count": 16700,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     }
@@ -381,7 +414,8 @@
      "tier": "pawn",
      "count": 41200,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": "22"
     },
@@ -390,7 +424,8 @@
      "tier": "bishop",
      "count": 39600,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": "22"
     },
@@ -399,7 +434,8 @@
      "tier": "rook",
      "count": 22700,
      "aliases": [
-      "Tal"
+      "Tal",
+      "Mikhail"
      ],
      "note": "23"
     },
@@ -408,7 +444,8 @@
      "tier": "king",
      "count": 11800,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": "18"
     }
@@ -424,7 +461,8 @@
      "tier": "pawn",
      "count": 35200,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": "15 years"
     },
@@ -433,7 +471,8 @@
      "tier": "knight",
      "count": 27400,
      "aliases": [
-      "Lasker"
+      "Lasker",
+      "Emanuel"
      ],
      "note": "27 years"
     },
@@ -442,7 +481,8 @@
      "tier": "rook",
      "count": 14300,
      "aliases": [
-      "Alekhine"
+      "Alekhine",
+      "Alexander"
      ],
      "note": "17 years"
     },
@@ -451,7 +491,8 @@
      "tier": "queen",
      "count": 12600,
      "aliases": [
-      "Karpov"
+      "Karpov",
+      "Anatoly"
      ],
      "note": "16 years across two reigns"
     },
@@ -460,7 +501,8 @@
      "tier": "king",
      "count": 9100,
      "aliases": [
-      "Botvinnik"
+      "Botvinnik",
+      "Mikhail"
      ],
      "note": "13 years across three reigns"
     }
@@ -477,7 +519,8 @@
      "count": 64200,
      "aliases": [
       "Kasparov",
-      "Gary Kasparov"
+      "Gary Kasparov",
+      "Garry"
      ],
      "note": "Champion from 1985."
     },
@@ -487,7 +530,8 @@
      "count": 48300,
      "aliases": [
       "Karpov",
-      "Anatoli Karpov"
+      "Anatoli Karpov",
+      "Anatoly"
      ],
      "note": "Took the title in 1975."
     },
@@ -497,7 +541,8 @@
      "count": 36100,
      "aliases": [
       "Tal",
-      "Misha Tal"
+      "Misha Tal",
+      "Mikhail"
      ],
      "note": "Won in 1960."
     },
@@ -507,7 +552,8 @@
      "count": 27400,
      "aliases": [
       "Spassky",
-      "Spasky"
+      "Spasky",
+      "Boris"
      ],
      "note": "Lost to Fischer in 1972."
     },
@@ -526,7 +572,8 @@
      "count": 11500,
      "aliases": [
       "Petrosian",
-      "Petrosyan"
+      "Petrosyan",
+      "Tigran"
      ],
      "note": "Champion 1963 to 1969."
     },
@@ -537,7 +584,8 @@
      "aliases": [
       "Smyslov",
       "Vassily Smyslov",
-      "Vasili Smyslov"
+      "Vasili Smyslov",
+      "Vasily"
      ],
      "note": "Champion 1957 to 1958."
     }
@@ -555,7 +603,8 @@
      "aliases": [
       "Fischer",
       "Robert Fischer",
-      "Robert James Fischer"
+      "Robert James Fischer",
+      "Bobby"
      ],
      "note": "Died in 2008."
     },
@@ -565,7 +614,8 @@
      "count": 34800,
      "aliases": [
       "Tal",
-      "Misha Tal"
+      "Misha Tal",
+      "Mikhail"
      ],
      "note": "Died in 1992."
     },
@@ -587,7 +637,8 @@
      "aliases": [
       "Alekhine",
       "Aljechin",
-      "Alexandre Alekhine"
+      "Alexandre Alekhine",
+      "Alexander"
      ],
      "note": "Died holding the title in 1946."
     },
@@ -597,7 +648,8 @@
      "count": 18700,
      "aliases": [
       "Lasker",
-      "Emmanuel Lasker"
+      "Emmanuel Lasker",
+      "Emanuel"
      ],
      "note": "Champion for 27 years."
     },
@@ -607,7 +659,8 @@
      "count": 14600,
      "aliases": [
       "Spassky",
-      "Spasky"
+      "Spasky",
+      "Boris"
      ],
      "note": "Died in 2025."
     },
@@ -626,7 +679,8 @@
      "count": 8200,
      "aliases": [
       "Petrosian",
-      "Petrosyan"
+      "Petrosyan",
+      "Tigran"
      ],
      "note": "Died in 1984."
     },
@@ -636,7 +690,8 @@
      "count": 6300,
      "aliases": [
       "Steinitz",
-      "William Steinitz"
+      "William Steinitz",
+      "Wilhelm"
      ],
      "note": "The first official champion."
     },
@@ -645,7 +700,8 @@
      "tier": "pawn",
      "count": 4700,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": "Later president of FIDE."
     },
@@ -656,7 +712,8 @@
      "aliases": [
       "Smyslov",
       "Vassily Smyslov",
-      "Vasili Smyslov"
+      "Vasili Smyslov",
+      "Vasily"
      ],
      "note": "Died in 2010."
     }
@@ -673,7 +730,8 @@
      "count": 46800,
      "aliases": [
       "Hou",
-      "Yifan Hou"
+      "Yifan Hou",
+      "Yifan"
      ],
      "note": "First won it in 2010."
     },
@@ -683,7 +741,8 @@
      "count": 37200,
      "aliases": [
       "Ju",
-      "Wenjun Ju"
+      "Wenjun Ju",
+      "Wenjun"
      ],
      "note": "Won the title in 2018."
     },
@@ -693,7 +752,8 @@
      "count": 21500,
      "aliases": [
       "Kosteniuk",
-      "Aleksandra Kosteniuk"
+      "Aleksandra Kosteniuk",
+      "Alexandra"
      ],
      "note": "Champion from 2008."
     },
@@ -703,7 +763,8 @@
      "count": 11900,
      "aliases": [
       "Tan",
-      "Zhongyi Tan"
+      "Zhongyi Tan",
+      "Zhongyi"
      ],
      "note": "Champion from 2017."
     },
@@ -713,7 +774,8 @@
      "count": 8700,
      "aliases": [
       "Muzychuk",
-      "Maria Muzychuk"
+      "Maria Muzychuk",
+      "Mariya"
      ],
      "note": "Champion from 2015."
     },
@@ -722,7 +784,8 @@
      "tier": "pawn",
      "count": 5600,
      "aliases": [
-      "Stefanova"
+      "Stefanova",
+      "Antoaneta"
      ],
      "note": "Champion from 2004."
     },
@@ -731,7 +794,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Ushenina"
+      "Ushenina",
+      "Anna"
      ],
      "note": "Champion from 2012."
     },
@@ -741,7 +805,8 @@
      "count": 2600,
      "aliases": [
       "Zhu",
-      "Chen Zhu"
+      "Chen Zhu",
+      "Chen"
      ],
      "note": "Champion from 2001."
     },
@@ -751,7 +816,8 @@
      "count": 1500,
      "aliases": [
       "Xu",
-      "Yuhua Xu"
+      "Yuhua Xu",
+      "Yuhua"
      ],
      "note": "Champion from 2006."
     }
@@ -770,7 +836,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": "FIDE champion from 2000."
     },
@@ -780,7 +847,8 @@
      "count": 38400,
      "aliases": [
       "Karpov",
-      "Anatoli Karpov"
+      "Anatoli Karpov",
+      "Anatoly"
      ],
      "note": "Held it from 1993 to 1999."
     },
@@ -789,7 +857,8 @@
      "tier": "pawn",
      "count": 19600,
      "aliases": [
-      "Topalov"
+      "Topalov",
+      "Veselin"
      ],
      "note": "Won at San Luis in 2005."
     },
@@ -799,7 +868,8 @@
      "count": 7800,
      "aliases": [
       "Ponomariov",
-      "Ponomarev"
+      "Ponomarev",
+      "Ruslan"
      ],
      "note": "Won aged 18."
     },
@@ -809,7 +879,8 @@
      "count": 4300,
      "aliases": [
       "Khalifman",
-      "Aleksandr Khalifman"
+      "Aleksandr Khalifman",
+      "Alexander"
      ],
      "note": "Las Vegas, 1999."
     },
@@ -820,7 +891,8 @@
      "aliases": [
       "Kasimdzhanov",
       "Kasimjanov",
-      "Rustam Kasimjanov"
+      "Rustam Kasimjanov",
+      "Rustam"
      ],
      "note": "Tripoli, 2004."
     }
@@ -837,7 +909,8 @@
      "count": 68000,
      "aliases": [
       "Tal",
-      "Misha Tal"
+      "Misha Tal",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -847,7 +920,8 @@
      "count": 19100,
      "aliases": [
       "Spassky",
-      "Spasky"
+      "Spasky",
+      "Boris"
      ],
      "note": ""
     },
@@ -857,7 +931,8 @@
      "count": 5300,
      "aliases": [
       "Petrosian",
-      "Petrosyan"
+      "Petrosyan",
+      "Tigran"
      ],
      "note": ""
     },
@@ -895,7 +970,8 @@
      "aliases": [
       "Alekhine",
       "Aljechin",
-      "Alexandre Alekhine"
+      "Alexandre Alekhine",
+      "Alexander"
      ],
      "note": ""
     },
@@ -905,7 +981,8 @@
      "count": 5300,
      "aliases": [
       "Lasker",
-      "Emmanuel Lasker"
+      "Emmanuel Lasker",
+      "Emanuel"
      ],
      "note": ""
     },
@@ -914,7 +991,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": ""
     }
@@ -933,7 +1011,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -944,7 +1023,8 @@
      "aliases": [
       "Gukesh",
       "D Gukesh",
-      "Dommaraju Gukesh"
+      "Dommaraju Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     },
@@ -954,7 +1034,8 @@
      "count": 5300,
      "aliases": [
       "Ding",
-      "Liren Ding"
+      "Liren Ding",
+      "Liren"
      ],
      "note": ""
     },
@@ -964,7 +1045,8 @@
      "count": 1500,
      "aliases": [
       "Sindarov",
-      "Javohir Sindarov"
+      "Javohir Sindarov",
+      "Javokhir"
      ],
      "note": ""
     }
@@ -982,7 +1064,8 @@
      "aliases": [
       "Polgar",
       "Zsuzsa Polgar",
-      "Susan Polgar"
+      "Susan Polgar",
+      "Susan"
      ],
      "note": ""
     },
@@ -992,7 +1075,8 @@
      "count": 39400,
      "aliases": [
       "Menchik",
-      "Vera Menchik-Stevenson"
+      "Vera Menchik-Stevenson",
+      "Vera"
      ],
      "note": ""
     },
@@ -1012,7 +1096,8 @@
      "count": 13300,
      "aliases": [
       "Xie",
-      "Jun Xie"
+      "Jun Xie",
+      "Jun"
      ],
      "note": ""
     },
@@ -1022,7 +1107,8 @@
      "count": 7700,
      "aliases": [
       "Chiburdanidze",
-      "Maya Chiburdanidze"
+      "Maya Chiburdanidze",
+      "Maia"
      ],
      "note": ""
     },
@@ -1032,7 +1118,8 @@
      "count": 4500,
      "aliases": [
       "Rudenko",
-      "Ludmila Rudenko"
+      "Ludmila Rudenko",
+      "Lyudmila"
      ],
      "note": ""
     },
@@ -1042,7 +1129,8 @@
      "count": 2600,
      "aliases": [
       "Bykova",
-      "Elizaveta Bykova"
+      "Elizaveta Bykova",
+      "Elisaveta"
      ],
      "note": ""
     },
@@ -1051,7 +1139,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Rubtsova"
+      "Rubtsova",
+      "Olga"
      ],
      "note": ""
     }
@@ -1068,7 +1157,8 @@
      "count": 68000,
      "aliases": [
       "Hou",
-      "Yifan Hou"
+      "Yifan Hou",
+      "Yifan"
      ],
      "note": ""
     },
@@ -1078,7 +1168,8 @@
      "count": 31700,
      "aliases": [
       "Ju",
-      "Wenjun Ju"
+      "Wenjun Ju",
+      "Wenjun"
      ],
      "note": ""
     },
@@ -1088,7 +1179,8 @@
      "count": 14800,
      "aliases": [
       "Xie",
-      "Jun Xie"
+      "Jun Xie",
+      "Jun"
      ],
      "note": ""
     },
@@ -1098,7 +1190,8 @@
      "count": 6900,
      "aliases": [
       "Tan",
-      "Zhongyi Tan"
+      "Zhongyi Tan",
+      "Zhongyi"
      ],
      "note": ""
     },
@@ -1108,7 +1201,8 @@
      "count": 3200,
      "aliases": [
       "Zhu",
-      "Chen Zhu"
+      "Chen Zhu",
+      "Chen"
      ],
      "note": ""
     },
@@ -1118,7 +1212,8 @@
      "count": 1500,
      "aliases": [
       "Xu",
-      "Yuhua Xu"
+      "Yuhua Xu",
+      "Yuhua"
      ],
      "note": ""
     }
@@ -1135,7 +1230,8 @@
      "count": 68000,
      "aliases": [
       "Kasparov",
-      "Gary Kasparov"
+      "Gary Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -1147,7 +1243,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -1157,7 +1254,8 @@
      "count": 5300,
      "aliases": [
       "Karpov",
-      "Anatoli Karpov"
+      "Anatoli Karpov",
+      "Anatoly"
      ],
      "note": ""
     },
@@ -1167,7 +1265,8 @@
      "count": 1500,
      "aliases": [
       "Spassky",
-      "Spasky"
+      "Spasky",
+      "Boris"
      ],
      "note": ""
     }
@@ -1196,7 +1295,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -1207,7 +1307,8 @@
      "aliases": [
       "Karjakin",
       "Sergei Karjakin",
-      "Kariakin"
+      "Kariakin",
+      "Sergey"
      ],
      "note": ""
     },
@@ -1216,7 +1317,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Abdusattorov"
+      "Abdusattorov",
+      "Nodirbek"
      ],
      "note": ""
     },
@@ -1227,7 +1329,8 @@
      "aliases": [
       "Ivanchuk",
       "Vassily Ivanchuk",
-      "Vasily Ivanchuk"
+      "Vasily Ivanchuk",
+      "Vasyl"
      ],
      "note": ""
     },
@@ -1236,7 +1339,8 @@
      "tier": "pawn",
      "count": 4500,
      "aliases": [
-      "Dubov"
+      "Dubov",
+      "Daniil"
      ],
      "note": ""
     },
@@ -1246,7 +1350,8 @@
      "count": 2600,
      "aliases": [
       "Mamedyarov",
-      "Shak"
+      "Shak",
+      "Shakhriyar"
      ],
      "note": ""
     },
@@ -1255,7 +1360,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Murzin"
+      "Murzin",
+      "Volodar"
      ],
      "note": ""
     }
@@ -1284,7 +1390,8 @@
       "Nepomniachtchi",
       "Nepo",
       "Ian Nepo",
-      "Nepomniachchi"
+      "Nepomniachchi",
+      "Ian"
      ],
      "note": ""
     },
@@ -1294,7 +1401,8 @@
      "count": 14800,
      "aliases": [
       "Grischuk",
-      "Alexandre Grischuk"
+      "Alexandre Grischuk",
+      "Alexander"
      ],
      "note": ""
     },
@@ -1306,7 +1414,8 @@
       "Vachier-Lagrave",
       "MVL",
       "Maxime Vachier",
-      "Vachier"
+      "Vachier",
+      "Maxime"
      ],
      "note": ""
     },
@@ -1317,7 +1426,8 @@
      "aliases": [
       "Karjakin",
       "Sergei Karjakin",
-      "Kariakin"
+      "Kariakin",
+      "Sergey"
      ],
      "note": ""
     },
@@ -1356,7 +1466,8 @@
      "count": 36000,
      "aliases": [
       "Caruana",
-      "Fabi"
+      "Fabi",
+      "Fabiano"
      ],
      "note": ""
     },
@@ -1367,7 +1478,8 @@
      "aliases": [
       "Gukesh",
       "D Gukesh",
-      "Dommaraju Gukesh"
+      "Dommaraju Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     },
@@ -1379,7 +1491,8 @@
       "Nepomniachtchi",
       "Nepo",
       "Ian Nepo",
-      "Nepomniachchi"
+      "Nepomniachchi",
+      "Ian"
      ],
      "note": ""
     },
@@ -1389,7 +1502,8 @@
      "count": 5300,
      "aliases": [
       "Sindarov",
-      "Javohir Sindarov"
+      "Javohir Sindarov",
+      "Javokhir"
      ],
      "note": ""
     },
@@ -1401,7 +1515,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -1412,7 +1527,8 @@
      "aliases": [
       "Karjakin",
       "Sergei Karjakin",
-      "Kariakin"
+      "Kariakin",
+      "Sergey"
      ],
      "note": ""
     }
@@ -1429,7 +1545,8 @@
      "count": 68000,
      "aliases": [
       "Chigorin",
-      "Tchigorin"
+      "Tchigorin",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -1439,7 +1556,8 @@
      "count": 39400,
      "aliases": [
       "Marshall",
-      "Frank James Marshall"
+      "Frank James Marshall",
+      "Frank"
      ],
      "note": ""
     },
@@ -1448,7 +1566,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Tarrasch"
+      "Tarrasch",
+      "Siegbert"
      ],
      "note": ""
     },
@@ -1457,7 +1576,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Zukertort"
+      "Zukertort",
+      "Johannes"
      ],
      "note": ""
     },
@@ -1468,7 +1588,8 @@
      "aliases": [
       "Bogoljubov",
       "Bogolyubov",
-      "Bogoljubow"
+      "Bogoljubow",
+      "Efim"
      ],
      "note": ""
     },
@@ -1478,7 +1599,8 @@
      "count": 4500,
      "aliases": [
       "Schlechter",
-      "Karl Schlechter"
+      "Karl Schlechter",
+      "Carl"
      ],
      "note": ""
     },
@@ -1488,7 +1610,8 @@
      "count": 2600,
      "aliases": [
       "Janowski",
-      "David Janowski"
+      "David Janowski",
+      "Dawid"
      ],
      "note": ""
     },
@@ -1497,7 +1620,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Gunsberg"
+      "Gunsberg",
+      "Isidor"
      ],
      "note": ""
     }
@@ -1516,7 +1640,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -1525,7 +1650,8 @@
      "tier": "pawn",
      "count": 31700,
      "aliases": [
-      "Botvinnik"
+      "Botvinnik",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -1534,7 +1660,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Topalov"
+      "Topalov",
+      "Veselin"
      ],
      "note": ""
     },
@@ -1544,7 +1671,8 @@
      "count": 6900,
      "aliases": [
       "Ponomariov",
-      "Ponomarev"
+      "Ponomarev",
+      "Ruslan"
      ],
      "note": ""
     },
@@ -1553,7 +1681,8 @@
      "tier": "pawn",
      "count": 3200,
      "aliases": [
-      "Khalifman"
+      "Khalifman",
+      "Alexander"
      ],
      "note": ""
     },
@@ -1563,7 +1692,8 @@
      "count": 1500,
      "aliases": [
       "Kasimdzhanov",
-      "Kasimjanov"
+      "Kasimjanov",
+      "Rustam"
      ],
      "note": ""
     }
@@ -1579,7 +1709,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": ""
     },
@@ -1588,7 +1719,8 @@
      "tier": "pawn",
      "count": 46400,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -1597,7 +1729,8 @@
      "tier": "pawn",
      "count": 31700,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -1606,7 +1739,8 @@
      "tier": "pawn",
      "count": 21700,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -1615,7 +1749,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Karpov"
+      "Karpov",
+      "Anatoly"
      ],
      "note": ""
     },
@@ -1624,7 +1759,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     },
@@ -1633,7 +1769,8 @@
      "tier": "pawn",
      "count": 6900,
      "aliases": [
-      "Ding"
+      "Ding",
+      "Liren"
      ],
      "note": ""
     },
@@ -1642,7 +1779,8 @@
      "tier": "pawn",
      "count": 4700,
      "aliases": [
-      "Topalov"
+      "Topalov",
+      "Veselin"
      ],
      "note": ""
     },
@@ -1651,7 +1789,8 @@
      "tier": "pawn",
      "count": 3200,
      "aliases": [
-      "Ponomariov"
+      "Ponomariov",
+      "Ruslan"
      ],
      "note": ""
     },
@@ -1660,7 +1799,8 @@
      "tier": "pawn",
      "count": 2200,
      "aliases": [
-      "Khalifman"
+      "Khalifman",
+      "Alexander"
      ],
      "note": ""
     },
@@ -1669,7 +1809,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Kasimdzhanov"
+      "Kasimdzhanov",
+      "Rustam"
      ],
      "note": ""
     }
@@ -1685,7 +1826,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -1694,7 +1836,8 @@
      "tier": "pawn",
      "count": 46400,
      "aliases": [
-      "Spassky"
+      "Spassky",
+      "Boris"
      ],
      "note": ""
     },
@@ -1703,7 +1846,8 @@
      "tier": "pawn",
      "count": 31700,
      "aliases": [
-      "Karpov"
+      "Karpov",
+      "Anatoly"
      ],
      "note": ""
     },
@@ -1721,7 +1865,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Tal"
+      "Tal",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -1730,7 +1875,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Alekhine"
+      "Alekhine",
+      "Alexander"
      ],
      "note": ""
     },
@@ -1739,7 +1885,8 @@
      "tier": "pawn",
      "count": 6900,
      "aliases": [
-      "Petrosian"
+      "Petrosian",
+      "Tigran"
      ],
      "note": ""
     },
@@ -1757,7 +1904,8 @@
      "tier": "pawn",
      "count": 3200,
      "aliases": [
-      "Lasker"
+      "Lasker",
+      "Emanuel"
      ],
      "note": ""
     },
@@ -1766,7 +1914,8 @@
      "tier": "pawn",
      "count": 2200,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": ""
     },
@@ -1775,7 +1924,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Smyslov"
+      "Smyslov",
+      "Vasily"
      ],
      "note": ""
     }
@@ -1791,7 +1941,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": ""
     },
@@ -1800,7 +1951,8 @@
      "tier": "pawn",
      "count": 44500,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -1809,7 +1961,8 @@
      "tier": "pawn",
      "count": 29100,
      "aliases": [
-      "Karpov"
+      "Karpov",
+      "Anatoly"
      ],
      "note": ""
     },
@@ -1818,7 +1971,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -1827,7 +1981,8 @@
      "tier": "pawn",
      "count": 12500,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -1836,7 +1991,8 @@
      "tier": "pawn",
      "count": 8200,
      "aliases": [
-      "Lasker"
+      "Lasker",
+      "Emanuel"
      ],
      "note": ""
     },
@@ -1845,7 +2001,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Alekhine"
+      "Alekhine",
+      "Alexander"
      ],
      "note": ""
     },
@@ -1854,7 +2011,8 @@
      "tier": "pawn",
      "count": 3500,
      "aliases": [
-      "Botvinnik"
+      "Botvinnik",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -1863,7 +2021,8 @@
      "tier": "pawn",
      "count": 2300,
      "aliases": [
-      "Petrosian"
+      "Petrosian",
+      "Tigran"
      ],
      "note": ""
     },
@@ -1872,7 +2031,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Steinitz"
+      "Steinitz",
+      "Wilhelm"
      ],
      "note": ""
     }
@@ -1888,7 +2048,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     },
@@ -1897,7 +2058,8 @@
      "tier": "pawn",
      "count": 36000,
      "aliases": [
-      "Tal"
+      "Tal",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -1906,7 +2068,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Spassky"
+      "Spassky",
+      "Boris"
      ],
      "note": ""
     },
@@ -1924,7 +2087,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Ding"
+      "Ding",
+      "Liren"
      ],
      "note": ""
     },
@@ -1933,7 +2097,8 @@
      "tier": "pawn",
      "count": 2800,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": ""
     },
@@ -1942,7 +2107,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Smyslov"
+      "Smyslov",
+      "Vasily"
      ],
      "note": ""
     }
@@ -1958,7 +2124,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Kosteniuk"
+      "Kosteniuk",
+      "Alexandra"
      ],
      "note": ""
     },
@@ -1967,7 +2134,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Rudenko"
+      "Rudenko",
+      "Lyudmila"
      ],
      "note": ""
     },
@@ -1976,7 +2144,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Bykova"
+      "Bykova",
+      "Elisaveta"
      ],
      "note": ""
     },
@@ -1985,7 +2154,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Rubtsova"
+      "Rubtsova",
+      "Olga"
      ],
      "note": ""
     }
@@ -2001,7 +2171,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": ""
     },
@@ -2010,7 +2181,8 @@
      "tier": "pawn",
      "count": 46400,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -2019,7 +2191,8 @@
      "tier": "pawn",
      "count": 31700,
      "aliases": [
-      "Aronian"
+      "Aronian",
+      "Levon"
      ],
      "note": ""
     },
@@ -2028,7 +2201,8 @@
      "tier": "pawn",
      "count": 21700,
      "aliases": [
-      "Sindarov"
+      "Sindarov",
+      "Javokhir"
      ],
      "note": ""
     },
@@ -2037,7 +2211,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -2046,7 +2221,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Karjakin"
+      "Karjakin",
+      "Sergey"
      ],
      "note": ""
     },
@@ -2055,7 +2231,8 @@
      "tier": "pawn",
      "count": 6900,
      "aliases": [
-      "Duda"
+      "Duda",
+      "Jan-Krzysztof"
      ],
      "note": ""
     },
@@ -2064,7 +2241,8 @@
      "tier": "pawn",
      "count": 4700,
      "aliases": [
-      "Radjabov"
+      "Radjabov",
+      "Teimour"
      ],
      "note": ""
     },
@@ -2073,7 +2251,8 @@
      "tier": "pawn",
      "count": 3200,
      "aliases": [
-      "Svidler"
+      "Svidler",
+      "Peter"
      ],
      "note": ""
     },
@@ -2082,7 +2261,8 @@
      "tier": "pawn",
      "count": 2200,
      "aliases": [
-      "Gelfand"
+      "Gelfand",
+      "Boris"
      ],
      "note": ""
     },
@@ -2091,7 +2271,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Kamsky"
+      "Kamsky",
+      "Gata"
      ],
      "note": ""
     }
@@ -2107,7 +2288,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Nakamura"
+      "Nakamura",
+      "Hikaru"
      ],
      "note": ""
     },
@@ -2116,7 +2298,8 @@
      "tier": "pawn",
      "count": 42200,
      "aliases": [
-      "Caruana"
+      "Caruana",
+      "Fabiano"
      ],
      "note": ""
     },
@@ -2125,7 +2308,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Aronian"
+      "Aronian",
+      "Levon"
      ],
      "note": ""
     },
@@ -2134,7 +2318,8 @@
      "tier": "pawn",
      "count": 16300,
      "aliases": [
-      "Firouzja"
+      "Firouzja",
+      "Alireza"
      ],
      "note": ""
     },
@@ -2152,7 +2337,8 @@
      "tier": "pawn",
      "count": 6300,
      "aliases": [
-      "Grischuk"
+      "Grischuk",
+      "Alexander"
      ],
      "note": ""
     },
@@ -2162,7 +2348,8 @@
      "count": 3900,
      "aliases": [
       "Vachier-Lagrave",
-      "MVL"
+      "MVL",
+      "Maxime"
      ],
      "note": ""
     },
@@ -2171,7 +2358,8 @@
      "tier": "pawn",
      "count": 2400,
      "aliases": [
-      "Mamedyarov"
+      "Mamedyarov",
+      "Shakhriyar"
      ],
      "note": ""
     },
@@ -2180,7 +2368,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Erigaisi"
+      "Erigaisi",
+      "Arjun"
      ],
      "note": ""
     }
@@ -2196,7 +2385,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": ""
     },
@@ -2205,7 +2395,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     },
@@ -2214,7 +2405,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Ding"
+      "Ding",
+      "Liren"
      ],
      "note": ""
     },
@@ -2223,7 +2415,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Sindarov"
+      "Sindarov",
+      "Javokhir"
      ],
      "note": ""
     }
@@ -2239,7 +2432,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -2248,7 +2442,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -2257,7 +2452,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Karpov"
+      "Karpov",
+      "Anatoly"
      ],
      "note": ""
     },
@@ -2266,7 +2462,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -2275,7 +2472,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Topalov"
+      "Topalov",
+      "Veselin"
      ],
      "note": ""
     }
@@ -2291,7 +2489,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -2300,7 +2499,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Karpov"
+      "Karpov",
+      "Anatoly"
      ],
      "note": ""
     },
@@ -2309,7 +2509,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -2318,7 +2519,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Khalifman"
+      "Khalifman",
+      "Alexander"
      ],
      "note": ""
     },
@@ -2327,7 +2529,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Kasimdzhanov"
+      "Kasimdzhanov",
+      "Rustam"
      ],
      "note": ""
     }
@@ -2447,7 +2650,8 @@
      "tier": "pawn",
      "count": 52300,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -2456,7 +2660,8 @@
      "tier": "knight",
      "count": 28100,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     },
@@ -2466,7 +2671,8 @@
      "count": 24600,
      "aliases": [
       "Praggnanandhaa",
-      "Pragg"
+      "Pragg",
+      "Rameshbabu"
      ],
      "note": ""
     },
@@ -2475,7 +2681,8 @@
      "tier": "bishop",
      "count": 18700,
      "aliases": [
-      "Arjun"
+      "Arjun",
+      "Erigaisi"
      ],
      "note": ""
     },
@@ -2484,7 +2691,8 @@
      "tier": "bishop",
      "count": 13600,
      "aliases": [
-      "Humpy"
+      "Humpy",
+      "Koneru"
      ],
      "note": ""
     },
@@ -2493,7 +2701,8 @@
      "tier": "rook",
      "count": 11200,
      "aliases": [
-      "Vidit"
+      "Vidit",
+      "Gujrathi"
      ],
      "note": ""
     },
@@ -2502,7 +2711,8 @@
      "tier": "rook",
      "count": 9400,
      "aliases": [
-      "Harikrishna"
+      "Harikrishna",
+      "Pentala"
      ],
      "note": ""
     },
@@ -2511,7 +2721,8 @@
      "tier": "queen",
      "count": 8800,
      "aliases": [
-      "Nihal"
+      "Nihal",
+      "Sarin"
      ],
      "note": ""
     },
@@ -2520,7 +2731,8 @@
      "tier": "queen",
      "count": 4100,
      "aliases": [
-      "Harika"
+      "Harika",
+      "Dronavalli"
      ],
      "note": ""
     },
@@ -2529,7 +2741,8 @@
      "tier": "king",
      "count": 3600,
      "aliases": [
-      "Sasikiran"
+      "Sasikiran",
+      "Krishnan"
      ],
      "note": ""
     }
@@ -2555,7 +2768,8 @@
      "tier": "knight",
      "count": 47300,
      "aliases": [
-      "Caruana"
+      "Caruana",
+      "Fabiano"
      ],
      "note": ""
     },
@@ -2564,7 +2778,8 @@
      "tier": "knight",
      "count": 31200,
      "aliases": [
-      "So"
+      "So",
+      "Wesley"
      ],
      "note": ""
     },
@@ -2573,7 +2788,8 @@
      "tier": "bishop",
      "count": 27400,
      "aliases": [
-      "Aronian"
+      "Aronian",
+      "Levon"
      ],
      "note": ""
     },
@@ -2582,7 +2798,8 @@
      "tier": "bishop",
      "count": 17200,
      "aliases": [
-      "Niemann"
+      "Niemann",
+      "Hans"
      ],
      "note": ""
     },
@@ -2601,7 +2818,8 @@
      "tier": "rook",
      "count": 14100,
      "aliases": [
-      "Shankland"
+      "Shankland",
+      "Sam"
      ],
      "note": ""
     },
@@ -2610,7 +2828,8 @@
      "tier": "queen",
      "count": 8900,
      "aliases": [
-      "Robson"
+      "Robson",
+      "Ray"
      ],
      "note": ""
     },
@@ -2628,7 +2847,8 @@
      "tier": "king",
      "count": 7300,
      "aliases": [
-      "Kamsky"
+      "Kamsky",
+      "Gata"
      ],
      "note": ""
     }
@@ -2644,7 +2864,8 @@
      "tier": "pawn",
      "count": 61100,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": ""
     },
@@ -2653,7 +2874,8 @@
      "tier": "knight",
      "count": 14300,
      "aliases": [
-      "Agdestein"
+      "Agdestein",
+      "Simen"
      ],
      "note": ""
     },
@@ -2662,7 +2884,8 @@
      "tier": "bishop",
      "count": 8200,
      "aliases": [
-      "Tari"
+      "Tari",
+      "Aryan"
      ],
      "note": ""
     },
@@ -2680,7 +2903,8 @@
      "tier": "rook",
      "count": 2600,
      "aliases": [
-      "Christiansen"
+      "Christiansen",
+      "Johan-Sebastian"
      ],
      "note": ""
     },
@@ -2689,7 +2913,8 @@
      "tier": "queen",
      "count": 2100,
      "aliases": [
-      "Urkedal"
+      "Urkedal",
+      "Frode"
      ],
      "note": ""
     },
@@ -2698,7 +2923,8 @@
      "tier": "king",
      "count": 1700,
      "aliases": [
-      "Lie"
+      "Lie",
+      "Kjetil"
      ],
      "note": ""
     }
@@ -2714,7 +2940,8 @@
      "tier": "pawn",
      "count": 33400,
      "aliases": [
-      "Aronian"
+      "Aronian",
+      "Levon"
      ],
      "note": ""
     },
@@ -2723,7 +2950,8 @@
      "tier": "knight",
      "count": 9100,
      "aliases": [
-      "Akopian"
+      "Akopian",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -2732,7 +2960,8 @@
      "tier": "bishop",
      "count": 8700,
      "aliases": [
-      "Sargissian"
+      "Sargissian",
+      "Gabriel"
      ],
      "note": ""
     },
@@ -2741,7 +2970,8 @@
      "tier": "rook",
      "count": 7600,
      "aliases": [
-      "Movsesian"
+      "Movsesian",
+      "Sergei"
      ],
      "note": ""
     },
@@ -2750,7 +2980,8 @@
      "tier": "queen",
      "count": 3900,
      "aliases": [
-      "Vaganian"
+      "Vaganian",
+      "Rafael"
      ],
      "note": ""
     },
@@ -2759,7 +2990,8 @@
      "tier": "king",
      "count": 3200,
      "aliases": [
-      "Lputian"
+      "Lputian",
+      "Smbat"
      ],
      "note": ""
     }
@@ -2884,7 +3116,8 @@
      "count": 58900,
      "aliases": [
       "Ding",
-      "Liren Ding"
+      "Liren Ding",
+      "Liren"
      ],
      "note": "World champion 2023 to 2024."
     },
@@ -2894,7 +3127,8 @@
      "count": 34100,
      "aliases": [
       "Hou",
-      "Yifan Hou"
+      "Yifan Hou",
+      "Yifan"
      ],
      "note": ""
     },
@@ -2903,7 +3137,8 @@
      "tier": "pawn",
      "count": 22700,
      "aliases": [
-      "Yi Wei"
+      "Yi Wei",
+      "Wei"
      ],
      "note": ""
     },
@@ -2913,7 +3148,8 @@
      "count": 17300,
      "aliases": [
       "Ju",
-      "Wenjun Ju"
+      "Wenjun Ju",
+      "Wenjun"
      ],
      "note": ""
     },
@@ -2923,7 +3159,8 @@
      "count": 10400,
      "aliases": [
       "Yangyi Yu",
-      "Yu"
+      "Yu",
+      "Yangyi"
      ],
      "note": ""
     },
@@ -2932,7 +3169,9 @@
      "tier": "pawn",
      "count": 8100,
      "aliases": [
-      "Hao Wang"
+      "Hao Wang",
+      "Hao",
+      "Wang"
      ],
      "note": ""
     },
@@ -2942,7 +3181,8 @@
      "count": 4600,
      "aliases": [
       "Xiangzhi Bu",
-      "Bu"
+      "Bu",
+      "Xiangzhi"
      ],
      "note": ""
     },
@@ -2951,7 +3191,8 @@
      "tier": "pawn",
      "count": 3200,
      "aliases": [
-      "Chao Li"
+      "Chao Li",
+      "Chao"
      ],
      "note": ""
     },
@@ -2960,7 +3201,8 @@
      "tier": "pawn",
      "count": 1800,
      "aliases": [
-      "Jiangchuan Ye"
+      "Jiangchuan Ye",
+      "Jiangchuan"
      ],
      "note": ""
     }
@@ -2989,7 +3231,8 @@
       "Vachier-Lagrave",
       "MVL",
       "Maxime Vachier",
-      "Vachier"
+      "Vachier",
+      "Maxime"
      ],
      "note": ""
     },
@@ -2998,7 +3241,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Bacrot"
+      "Bacrot",
+      "Etienne"
      ],
      "note": ""
     },
@@ -3007,7 +3251,8 @@
      "tier": "pawn",
      "count": 8600,
      "aliases": [
-      "Lautier"
+      "Lautier",
+      "Joel"
      ],
      "note": ""
     },
@@ -3016,7 +3261,8 @@
      "tier": "pawn",
      "count": 5900,
      "aliases": [
-      "Fressinet"
+      "Fressinet",
+      "Laurent"
      ],
      "note": ""
     },
@@ -3027,7 +3273,8 @@
      "aliases": [
       "Maurizzi",
       "Marcandria Maurizzi",
-      "Marc Andria Maurizzi"
+      "Marc Andria Maurizzi",
+      "Marc'andria"
      ],
      "note": ""
     },
@@ -3053,7 +3300,8 @@
      "count": 54300,
      "aliases": [
       "Sindarov",
-      "Javohir Sindarov"
+      "Javohir Sindarov",
+      "Javokhir"
      ],
      "note": "Became world champion in December 2026."
     },
@@ -3063,7 +3311,8 @@
      "count": 41200,
      "aliases": [
       "Abdusattorov",
-      "Abdusattarov"
+      "Abdusattarov",
+      "Nodirbek"
      ],
      "note": ""
     },
@@ -3074,7 +3323,8 @@
      "aliases": [
       "Kasimdzhanov",
       "Kasimjanov",
-      "Rustam Kasimjanov"
+      "Rustam Kasimjanov",
+      "Rustam"
      ],
      "note": ""
     },
@@ -3104,7 +3354,8 @@
      "count": 2100,
      "aliases": [
       "Vakhidov",
-      "Jahongir Vakhidov"
+      "Jahongir Vakhidov",
+      "Jakhongir"
      ],
      "note": ""
     }
@@ -3122,7 +3373,8 @@
      "aliases": [
       "Judit",
       "J Polgar",
-      "Polgar Judit"
+      "Polgar Judit",
+      "Polgar"
      ],
      "note": ""
     },
@@ -3131,7 +3383,8 @@
      "tier": "pawn",
      "count": 33800,
      "aliases": [
-      "Leko"
+      "Leko",
+      "Peter"
      ],
      "note": "Drew a title match with Kramnik in 2004."
     },
@@ -3140,7 +3393,8 @@
      "tier": "pawn",
      "count": 14500,
      "aliases": [
-      "Portisch"
+      "Portisch",
+      "Lajos"
      ],
      "note": ""
     },
@@ -3149,7 +3403,8 @@
      "tier": "pawn",
      "count": 7900,
      "aliases": [
-      "Almasi"
+      "Almasi",
+      "Zoltan"
      ],
      "note": ""
     },
@@ -3158,7 +3413,8 @@
      "tier": "pawn",
      "count": 5200,
      "aliases": [
-      "Gledura"
+      "Gledura",
+      "Benjamin"
      ],
      "note": ""
     },
@@ -3176,7 +3432,8 @@
      "tier": "pawn",
      "count": 2400,
      "aliases": [
-      "Adorjan"
+      "Adorjan",
+      "Andras"
      ],
      "note": ""
     },
@@ -3185,7 +3442,8 @@
      "tier": "pawn",
      "count": 1600,
      "aliases": [
-      "Sax"
+      "Sax",
+      "Gyula"
      ],
      "note": ""
     }
@@ -3272,7 +3530,8 @@
       "Nepomniachtchi",
       "Nepo",
       "Ian Nepo",
-      "Nepomniachchi"
+      "Nepomniachchi",
+      "Ian"
      ],
      "note": ""
     },
@@ -3281,7 +3540,8 @@
      "tier": "pawn",
      "count": 46400,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -3292,7 +3552,8 @@
      "aliases": [
       "Karjakin",
       "Sergei Karjakin",
-      "Kariakin"
+      "Kariakin",
+      "Sergey"
      ],
      "note": ""
     },
@@ -3301,7 +3562,8 @@
      "tier": "pawn",
      "count": 21700,
      "aliases": [
-      "Grischuk"
+      "Grischuk",
+      "Alexander"
      ],
      "note": ""
     },
@@ -3310,7 +3572,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Dubov"
+      "Dubov",
+      "Daniil"
      ],
      "note": ""
     },
@@ -3319,7 +3582,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Svidler"
+      "Svidler",
+      "Peter"
      ],
      "note": ""
     },
@@ -3329,7 +3593,8 @@
      "count": 6900,
      "aliases": [
       "Esipenko",
-      "Andrei Esipenko"
+      "Andrei Esipenko",
+      "Andrey"
      ],
      "note": ""
     },
@@ -3338,7 +3603,8 @@
      "tier": "pawn",
      "count": 4700,
      "aliases": [
-      "Artemiev"
+      "Artemiev",
+      "Vladislav"
      ],
      "note": ""
     },
@@ -3357,7 +3623,8 @@
      "count": 2200,
      "aliases": [
       "Andreikin",
-      "Dmitri Andreikin"
+      "Dmitri Andreikin",
+      "Dmitry"
      ],
      "note": ""
     },
@@ -3382,7 +3649,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Short"
+      "Short",
+      "Nigel"
      ],
      "note": ""
     },
@@ -3392,7 +3660,8 @@
      "count": 44500,
      "aliases": [
       "Adams",
-      "Mickey Adams"
+      "Mickey Adams",
+      "Michael"
      ],
      "note": ""
     },
@@ -3401,7 +3670,8 @@
      "tier": "pawn",
      "count": 29100,
      "aliases": [
-      "Howell"
+      "Howell",
+      "David"
      ],
      "note": ""
     },
@@ -3420,7 +3690,8 @@
      "tier": "pawn",
      "count": 12500,
      "aliases": [
-      "McShane"
+      "McShane",
+      "Luke"
      ],
      "note": ""
     },
@@ -3429,7 +3700,8 @@
      "tier": "pawn",
      "count": 8200,
      "aliases": [
-      "Nunn"
+      "Nunn",
+      "John"
      ],
      "note": ""
     },
@@ -3438,7 +3710,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Sadler"
+      "Sadler",
+      "Matthew"
      ],
      "note": ""
     },
@@ -3448,7 +3721,8 @@
      "count": 3500,
      "aliases": [
       "Miles",
-      "Anthony Miles"
+      "Anthony Miles",
+      "Tony"
      ],
      "note": ""
     },
@@ -3458,7 +3732,8 @@
      "count": 2300,
      "aliases": [
       "Speelman",
-      "Jon Speelman"
+      "Jon Speelman",
+      "Jonathan"
      ],
      "note": ""
     },
@@ -3467,7 +3742,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Royal"
+      "Royal",
+      "Shreyas"
      ],
      "note": ""
     }
@@ -3483,7 +3759,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Giri"
+      "Giri",
+      "Anish"
      ],
      "note": ""
     },
@@ -3503,7 +3780,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": ""
     },
@@ -3512,7 +3790,8 @@
      "tier": "pawn",
      "count": 16300,
      "aliases": [
-      "Timman"
+      "Timman",
+      "Jan"
      ],
      "note": ""
     },
@@ -3550,7 +3829,8 @@
      "tier": "pawn",
      "count": 2400,
      "aliases": [
-      "Sosonko"
+      "Sosonko",
+      "Genna"
      ],
      "note": ""
     },
@@ -3559,7 +3839,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Bok"
+      "Bok",
+      "Benjamin"
      ],
      "note": ""
     }
@@ -3575,7 +3856,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Keymer"
+      "Keymer",
+      "Vincent"
      ],
      "note": ""
     },
@@ -3586,7 +3868,8 @@
      "aliases": [
       "Bluebaum",
       "Blubaum",
-      "Matthias Blubaum"
+      "Matthias Blubaum",
+      "Matthias"
      ],
      "note": ""
     },
@@ -3597,7 +3880,8 @@
      "aliases": [
       "Huebner",
       "Hubner",
-      "Robert Hubner"
+      "Robert Hubner",
+      "Robert"
      ],
      "note": ""
     },
@@ -3608,7 +3892,8 @@
      "aliases": [
       "Paehtz",
       "Pahtz",
-      "Elisabeth Pahtz"
+      "Elisabeth Pahtz",
+      "Elisabeth"
      ],
      "note": ""
     },
@@ -3617,7 +3902,8 @@
      "tier": "pawn",
      "count": 12500,
      "aliases": [
-      "Nisipeanu"
+      "Nisipeanu",
+      "Liviu-Dieter"
      ],
      "note": ""
     },
@@ -3626,7 +3912,8 @@
      "tier": "pawn",
      "count": 8200,
      "aliases": [
-      "Frederik"
+      "Frederik",
+      "Svane"
      ],
      "note": ""
     },
@@ -3644,7 +3931,8 @@
      "tier": "pawn",
      "count": 3500,
      "aliases": [
-      "Kollars"
+      "Kollars",
+      "Dmitrij"
      ],
      "note": ""
     },
@@ -3653,7 +3941,8 @@
      "tier": "pawn",
      "count": 2300,
      "aliases": [
-      "Donchenko"
+      "Donchenko",
+      "Alexander"
      ],
      "note": ""
     },
@@ -3662,7 +3951,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Uhlmann"
+      "Uhlmann",
+      "Wolfgang"
      ],
      "note": ""
     }
@@ -3679,7 +3969,8 @@
      "count": 68000,
      "aliases": [
       "Mamedyarov",
-      "Shak"
+      "Shak",
+      "Shakhriyar"
      ],
      "note": ""
     },
@@ -3690,7 +3981,8 @@
      "aliases": [
       "Radjabov",
       "Teymur Rajabov",
-      "Rajabov"
+      "Rajabov",
+      "Teimour"
      ],
      "note": ""
     },
@@ -3699,7 +3991,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Gashimov"
+      "Gashimov",
+      "Vugar"
      ],
      "note": ""
     },
@@ -3708,7 +4001,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Abasov"
+      "Abasov",
+      "Nijat"
      ],
      "note": ""
     },
@@ -3717,7 +4011,8 @@
      "tier": "pawn",
      "count": 7700,
      "aliases": [
-      "Suleymanli"
+      "Suleymanli",
+      "Aydin"
      ],
      "note": ""
     },
@@ -3726,7 +4021,8 @@
      "tier": "pawn",
      "count": 4500,
      "aliases": [
-      "Mamedov"
+      "Mamedov",
+      "Rauf"
      ],
      "note": ""
     },
@@ -3735,7 +4031,8 @@
      "tier": "pawn",
      "count": 2600,
      "aliases": [
-      "Safarli"
+      "Safarli",
+      "Eltaj"
      ],
      "note": ""
     },
@@ -3744,7 +4041,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Guseinov"
+      "Guseinov",
+      "Gadir"
      ],
      "note": ""
     }
@@ -3761,7 +4059,8 @@
      "count": 68000,
      "aliases": [
       "Duda",
-      "Jan Krzysztof Duda"
+      "Jan Krzysztof Duda",
+      "Jan-Krzysztof"
      ],
      "note": ""
     },
@@ -3770,7 +4069,8 @@
      "tier": "pawn",
      "count": 39400,
      "aliases": [
-      "Wojtaszek"
+      "Wojtaszek",
+      "Radoslaw"
      ],
      "note": ""
     },
@@ -3779,7 +4079,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Rubinstein"
+      "Rubinstein",
+      "Akiba"
      ],
      "note": ""
     },
@@ -3788,7 +4089,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Bartel"
+      "Bartel",
+      "Mateusz"
      ],
      "note": ""
     },
@@ -3797,7 +4099,8 @@
      "tier": "pawn",
      "count": 7700,
      "aliases": [
-      "Gajewski"
+      "Gajewski",
+      "Grzegorz"
      ],
      "note": ""
     },
@@ -3806,7 +4109,8 @@
      "tier": "pawn",
      "count": 4500,
      "aliases": [
-      "Krasenkow"
+      "Krasenkow",
+      "Michal"
      ],
      "note": ""
     },
@@ -3815,7 +4119,8 @@
      "tier": "pawn",
      "count": 2600,
      "aliases": [
-      "Socko"
+      "Socko",
+      "Monika"
      ],
      "note": ""
     },
@@ -3824,7 +4129,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Piorun"
+      "Piorun",
+      "Kacper"
      ],
      "note": ""
     }
@@ -3842,7 +4148,8 @@
      "aliases": [
       "Ivanchuk",
       "Vassily Ivanchuk",
-      "Vasily Ivanchuk"
+      "Vasily Ivanchuk",
+      "Vasyl"
      ],
      "note": ""
     },
@@ -3852,7 +4159,8 @@
      "count": 39400,
      "aliases": [
       "Ponomariov",
-      "Ponomarev"
+      "Ponomarev",
+      "Ruslan"
      ],
      "note": ""
     },
@@ -3861,7 +4169,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Anna"
+      "Anna",
+      "Muzychuk"
      ],
      "note": ""
     },
@@ -3880,7 +4189,8 @@
      "tier": "pawn",
      "count": 7700,
      "aliases": [
-      "Eljanov"
+      "Eljanov",
+      "Pavel"
      ],
      "note": ""
     },
@@ -3898,7 +4208,8 @@
      "tier": "pawn",
      "count": 2600,
      "aliases": [
-      "Korobov"
+      "Korobov",
+      "Anton"
      ],
      "note": ""
     },
@@ -3907,7 +4218,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Volokitin"
+      "Volokitin",
+      "Andrei"
      ],
      "note": ""
     }
@@ -3925,7 +4237,8 @@
      "aliases": [
       "Vallejo",
       "Vallejo Pons",
-      "Paco Vallejo"
+      "Paco Vallejo",
+      "Pons"
      ],
      "note": ""
     },
@@ -3936,7 +4249,8 @@
      "aliases": [
       "Anton",
       "David Anton",
-      "Anton Guijarro"
+      "Anton Guijarro",
+      "Guijarro"
      ],
      "note": ""
     },
@@ -3947,7 +4261,8 @@
      "aliases": [
       "Santos",
       "Jaime Santos",
-      "Santos Latasa"
+      "Santos Latasa",
+      "Latasa"
      ],
      "note": ""
     },
@@ -3956,7 +4271,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Illescas"
+      "Illescas",
+      "Miguel"
      ],
      "note": ""
     },
@@ -3965,7 +4281,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Pomar"
+      "Pomar",
+      "Arturo"
      ],
      "note": ""
     }
@@ -3992,7 +4309,8 @@
      "count": 26200,
      "aliases": [
       "Tabatabaei",
-      "Tabatabaie"
+      "Tabatabaie",
+      "Amin"
      ],
      "note": ""
     },
@@ -4011,7 +4329,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Idani"
+      "Idani",
+      "Pouya"
      ],
      "note": ""
     },
@@ -4020,7 +4339,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Daneshvar"
+      "Daneshvar",
+      "Bardiya"
      ],
      "note": ""
     }
@@ -4195,7 +4515,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Gelfand"
+      "Gelfand",
+      "Boris"
      ],
      "note": ""
     },
@@ -4204,7 +4525,8 @@
      "tier": "pawn",
      "count": 31700,
      "aliases": [
-      "Sutovsky"
+      "Sutovsky",
+      "Emil"
      ],
      "note": ""
     },
@@ -4213,7 +4535,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Smirin"
+      "Smirin",
+      "Ilia"
      ],
      "note": ""
     },
@@ -4222,7 +4545,8 @@
      "tier": "pawn",
      "count": 6900,
      "aliases": [
-      "Rodshtein"
+      "Rodshtein",
+      "Maxim"
      ],
      "note": ""
     },
@@ -4231,7 +4555,8 @@
      "tier": "pawn",
      "count": 3200,
      "aliases": [
-      "Psakhis"
+      "Psakhis",
+      "Lev"
      ],
      "note": ""
     },
@@ -4240,7 +4565,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Postny"
+      "Postny",
+      "Evgeny"
      ],
      "note": ""
     }
@@ -4256,7 +4582,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Navara"
+      "Navara",
+      "David"
      ],
      "note": ""
     },
@@ -4265,7 +4592,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Laznicka"
+      "Laznicka",
+      "Viktor"
      ],
      "note": ""
     },
@@ -4284,7 +4612,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Hort"
+      "Hort",
+      "Vlastimil"
      ],
      "note": ""
     },
@@ -4293,7 +4622,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Hracek"
+      "Hracek",
+      "Zbynek"
      ],
      "note": ""
     }
@@ -4320,7 +4650,8 @@
      "count": 19100,
      "aliases": [
       "Truong Son",
-      "Son Nguyen"
+      "Son Nguyen",
+      "Son"
      ],
      "note": ""
     },
@@ -4329,7 +4660,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Tuan Minh"
+      "Tuan Minh",
+      "Minh"
      ],
      "note": ""
     },
@@ -4338,7 +4670,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Thien Hai"
+      "Thien Hai",
+      "Hai"
      ],
      "note": ""
     }
@@ -4363,7 +4696,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Dominguez"
+      "Dominguez",
+      "Leinier"
      ],
      "note": ""
     },
@@ -4372,7 +4706,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Bruzon"
+      "Bruzon",
+      "Lazaro"
      ],
      "note": ""
     },
@@ -4381,7 +4716,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Quesada"
+      "Quesada",
+      "Yuniesky"
      ],
      "note": ""
     }
@@ -4397,7 +4733,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Topalov"
+      "Topalov",
+      "Veselin"
      ],
      "note": ""
     },
@@ -4406,7 +4743,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Stefanova"
+      "Stefanova",
+      "Antoaneta"
      ],
      "note": ""
     },
@@ -4415,7 +4753,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Cheparinov"
+      "Cheparinov",
+      "Ivan"
      ],
      "note": ""
     },
@@ -4424,7 +4763,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Georgiev"
+      "Georgiev",
+      "Kiril"
      ],
      "note": ""
     }
@@ -4440,7 +4780,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Gaprindashvili"
+      "Gaprindashvili",
+      "Nona"
      ],
      "note": ""
     },
@@ -4449,7 +4790,8 @@
      "tier": "pawn",
      "count": 31700,
      "aliases": [
-      "Jobava"
+      "Jobava",
+      "Baadur"
      ],
      "note": ""
     },
@@ -4458,7 +4800,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Chiburdanidze"
+      "Chiburdanidze",
+      "Maia"
      ],
      "note": ""
     },
@@ -4467,7 +4810,8 @@
      "tier": "pawn",
      "count": 6900,
      "aliases": [
-      "Dzagnidze"
+      "Dzagnidze",
+      "Nana"
      ],
      "note": ""
     },
@@ -4476,7 +4820,8 @@
      "tier": "pawn",
      "count": 3200,
      "aliases": [
-      "Pantsulaia"
+      "Pantsulaia",
+      "Levan"
      ],
      "note": ""
     },
@@ -4485,7 +4830,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Gagunashvili"
+      "Gagunashvili",
+      "Merab"
      ],
      "note": ""
     }
@@ -4521,7 +4867,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Yilmaz"
+      "Yilmaz",
+      "Mustafa"
      ],
      "note": ""
     },
@@ -4530,7 +4877,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Solak"
+      "Solak",
+      "Dragan"
      ],
      "note": ""
     },
@@ -4539,7 +4887,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Sanal"
+      "Sanal",
+      "Vahap"
      ],
      "note": ""
     }
@@ -4555,7 +4904,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Grandelius"
+      "Grandelius",
+      "Nils"
      ],
      "note": ""
     },
@@ -4564,7 +4914,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Andersson"
+      "Andersson",
+      "Ulf"
      ],
      "note": ""
     },
@@ -4573,7 +4924,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Cramling"
+      "Cramling",
+      "Pia"
      ],
      "note": ""
     },
@@ -4593,7 +4945,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Berg"
+      "Berg",
+      "Emanuel"
      ],
      "note": ""
     }
@@ -4611,7 +4964,8 @@
      "tier": "pawn",
      "count": 76400,
      "aliases": [
-      "Sicilian"
+      "Sicilian",
+      "Sicilian Defence"
      ],
      "note": ""
     },
@@ -4649,7 +5003,8 @@
      "tier": "knight",
      "count": 48100,
      "aliases": [
-      "French"
+      "French",
+      "French Defence"
      ],
      "note": ""
     },
@@ -4659,7 +5014,8 @@
      "count": 45600,
      "aliases": [
       "Caro Kann",
-      "Caro-Kann"
+      "Caro-Kann",
+      "Caro-Kann Defence"
      ],
      "note": ""
     },
@@ -4688,7 +5044,8 @@
      "aliases": [
       "Kings Indian",
       "KID",
-      "King's Indian"
+      "King's Indian",
+      "King's Indian Defence"
      ],
      "note": ""
     },
@@ -4698,7 +5055,8 @@
      "count": 26300,
      "aliases": [
       "Nimzo Indian",
-      "Nimzo"
+      "Nimzo",
+      "Nimzo-Indian Defence"
      ],
      "note": ""
     },
@@ -4707,7 +5065,8 @@
      "tier": "bishop",
      "count": 23100,
      "aliases": [
-      "Grunfeld"
+      "Grunfeld",
+      "Grünfeld Defence"
      ],
      "note": ""
     },
@@ -4734,7 +5093,8 @@
      "tier": "rook",
      "count": 15400,
      "aliases": [
-      "Dutch"
+      "Dutch",
+      "Dutch Defence"
      ],
      "note": ""
     },
@@ -4744,7 +5104,8 @@
      "count": 14300,
      "aliases": [
       "Scandinavian",
-      "Center Counter"
+      "Center Counter",
+      "Scandinavian Defence"
      ],
      "note": ""
     },
@@ -4753,7 +5114,8 @@
      "tier": "queen",
      "count": 12900,
      "aliases": [
-      "Pirc"
+      "Pirc",
+      "Pirc Defence"
      ],
      "note": ""
     },
@@ -4763,7 +5125,8 @@
      "count": 11800,
      "aliases": [
       "Alekhine Defense",
-      "Alekhine"
+      "Alekhine",
+      "Alekhine's Defence"
      ],
      "note": ""
     },
@@ -4781,7 +5144,8 @@
      "tier": "queen",
      "count": 9900,
      "aliases": [
-      "Slav"
+      "Slav",
+      "Slav Defence"
      ],
      "note": ""
     },
@@ -4790,7 +5154,8 @@
      "tier": "king",
      "count": 8700,
      "aliases": [
-      "Benoni"
+      "Benoni",
+      "Benoni Defence"
      ],
      "note": ""
     },
@@ -4844,7 +5209,8 @@
      "tier": "pawn",
      "count": 62400,
      "aliases": [
-      "Sicilian"
+      "Sicilian",
+      "Sicilian Defence"
      ],
      "note": ""
     },
@@ -4853,7 +5219,8 @@
      "tier": "knight",
      "count": 41200,
      "aliases": [
-      "French"
+      "French",
+      "French Defence"
      ],
      "note": ""
     },
@@ -4862,7 +5229,8 @@
      "tier": "bishop",
      "count": 39700,
      "aliases": [
-      "Caro Kann"
+      "Caro Kann",
+      "Caro-Kann Defence"
      ],
      "note": ""
     },
@@ -4898,7 +5266,8 @@
      "tier": "queen",
      "count": 21100,
      "aliases": [
-      "Scandinavian"
+      "Scandinavian",
+      "Scandinavian Defence"
      ],
      "note": ""
     },
@@ -4907,7 +5276,8 @@
      "tier": "queen",
      "count": 14700,
      "aliases": [
-      "Pirc"
+      "Pirc",
+      "Pirc Defence"
      ],
      "note": ""
     },
@@ -4916,7 +5286,8 @@
      "tier": "king",
      "count": 13200,
      "aliases": [
-      "Alekhine"
+      "Alekhine",
+      "Alekhine's Defence"
      ],
      "note": ""
     },
@@ -4925,7 +5296,8 @@
      "tier": "king",
      "count": 11800,
      "aliases": [
-      "Modern"
+      "Modern",
+      "Modern Defence"
      ],
      "note": ""
     }
@@ -4960,7 +5332,8 @@
      "count": 38900,
      "aliases": [
       "Kings Indian",
-      "KID"
+      "KID",
+      "King's Indian Defence"
      ],
      "note": ""
     },
@@ -4970,7 +5343,8 @@
      "count": 36700,
      "aliases": [
       "Nimzo Indian",
-      "Nimzo"
+      "Nimzo",
+      "Nimzo-Indian Defence"
      ],
      "note": ""
     },
@@ -4979,7 +5353,8 @@
      "tier": "bishop",
      "count": 24800,
      "aliases": [
-      "Grunfeld"
+      "Grunfeld",
+      "Grünfeld Defence"
      ],
      "note": ""
     },
@@ -4997,7 +5372,8 @@
      "tier": "rook",
      "count": 21900,
      "aliases": [
-      "Slav"
+      "Slav",
+      "Slav Defence"
      ],
      "note": ""
     },
@@ -5006,7 +5382,8 @@
      "tier": "rook",
      "count": 15600,
      "aliases": [
-      "Dutch"
+      "Dutch",
+      "Dutch Defence"
      ],
      "note": ""
     },
@@ -5015,7 +5392,8 @@
      "tier": "queen",
      "count": 13800,
      "aliases": [
-      "Benoni"
+      "Benoni",
+      "Benoni Defence"
      ],
      "note": ""
     },
@@ -5058,7 +5436,8 @@
      "tier": "pawn",
      "count": 61200,
      "aliases": [
-      "Sicilian"
+      "Sicilian",
+      "Sicilian Defence"
      ],
      "note": ""
     },
@@ -5067,7 +5446,8 @@
      "tier": "knight",
      "count": 42800,
      "aliases": [
-      "French"
+      "French",
+      "French Defence"
      ],
      "note": ""
     },
@@ -5095,7 +5475,8 @@
      "count": 28600,
      "aliases": [
       "Ruy Lopez",
-      "Ruy López"
+      "Ruy López",
+      "Spanish"
      ],
      "note": ""
     },
@@ -5104,7 +5485,8 @@
      "tier": "bishop",
      "count": 24900,
      "aliases": [
-      "Scandinavian"
+      "Scandinavian",
+      "Scandinavian Defence"
      ],
      "note": ""
     },
@@ -5113,7 +5495,8 @@
      "tier": "bishop",
      "count": 23400,
      "aliases": [
-      "Dutch"
+      "Dutch",
+      "Dutch Defence"
      ],
      "note": ""
     },
@@ -5126,7 +5509,8 @@
       "King's Indian",
       "Nimzo-Indian",
       "King's Indian Defense",
-      "KID"
+      "KID",
+      "Indian Defence"
      ],
      "note": ""
     },
@@ -5136,7 +5520,8 @@
      "count": 13200,
      "aliases": [
       "Petrov Defense",
-      "Petrov"
+      "Petrov",
+      "Russian"
      ],
      "note": ""
     },
@@ -5206,7 +5591,8 @@
      "tier": "pawn",
      "count": 41300,
      "aliases": [
-      "Caro Kann"
+      "Caro Kann",
+      "Caro-Kann Defence"
      ],
      "note": ""
     },
@@ -5215,7 +5601,8 @@
      "tier": "knight",
      "count": 34600,
      "aliases": [
-      "Pirc"
+      "Pirc",
+      "Pirc Defence"
      ],
      "note": ""
     },
@@ -5225,7 +5612,9 @@
      "count": 27800,
      "aliases": [
       "Alekhine Defense",
-      "Alekhine"
+      "Alekhine",
+      "Alekhine’s Defence",
+      "Alekhine’s"
      ],
      "note": ""
     },
@@ -5235,7 +5624,8 @@
      "count": 26400,
      "aliases": [
       "Nimzo Indian",
-      "Nimzo"
+      "Nimzo",
+      "Nimzo-Indian Defence"
      ],
      "note": ""
     },
@@ -5244,7 +5634,8 @@
      "tier": "bishop",
      "count": 23700,
      "aliases": [
-      "Grunfeld"
+      "Grunfeld",
+      "Grünfeld Defence"
      ],
      "note": ""
     },
@@ -5271,7 +5662,8 @@
      "tier": "rook",
      "count": 12600,
      "aliases": [
-      "Philidor"
+      "Philidor",
+      "Philidor Defence"
      ],
      "note": ""
     },
@@ -5307,7 +5699,8 @@
      "tier": "queen",
      "count": 5400,
      "aliases": [
-      "Chigorin"
+      "Chigorin",
+      "Chigorin Defence"
      ],
      "note": ""
     },
@@ -6309,7 +6702,8 @@
      "count": 13300,
      "aliases": [
       "Semi Slav",
-      "Semislav"
+      "Semislav",
+      "Semi-Slav Defence"
      ],
      "note": ""
     },
@@ -6442,7 +6836,8 @@
      "aliases": [
       "Owen",
       "Owens",
-      "Owen Defense"
+      "Owen Defense",
+      "Owen's Defence"
      ],
      "note": ""
     }
@@ -6524,7 +6919,8 @@
      "tier": "pawn",
      "count": 2400,
      "aliases": [
-      "Cambridge Springs"
+      "Cambridge Springs",
+      "Cambridge Springs Defence"
      ],
      "note": ""
     },
@@ -6702,7 +7098,8 @@
      "tier": "pawn",
      "count": 2400,
      "aliases": [
-      "Cunningham"
+      "Cunningham",
+      "Cunningham Defence"
      ],
      "note": ""
     },
@@ -6997,7 +7394,8 @@
      "tier": "pawn",
      "count": 8500,
      "aliases": [
-      "Anglo-Dutch Defence"
+      "Anglo-Dutch Defence",
+      "Anglo-Dutch"
      ],
      "note": ""
     },
@@ -7682,7 +8080,8 @@
      "tier": "pawn",
      "count": 6000,
      "aliases": [
-      "Flohr Defence"
+      "Flohr Defence",
+      "Flohr"
      ],
      "note": ""
     },
@@ -8820,14 +9219,18 @@
      "display": "Colorado Countergambit",
      "tier": "pawn",
      "count": 17000,
-     "aliases": [],
+     "aliases": [
+      "Colourado Countergambit"
+     ],
      "note": ""
     },
     {
      "display": "Colorado Countergambit Accepted",
      "tier": "pawn",
      "count": 12000,
-     "aliases": [],
+     "aliases": [
+      "Colourado Countergambit Accepted"
+     ],
      "note": ""
     },
     {
@@ -9398,7 +9801,9 @@
      "display": "Averbakh System",
      "tier": "pawn",
      "count": 6000,
-     "aliases": [],
+     "aliases": [
+      "Averbakh"
+     ],
      "note": ""
     },
     {
@@ -9739,7 +10144,9 @@
      "display": "Lasker Gambit",
      "tier": "pawn",
      "count": 4200,
-     "aliases": [],
+     "aliases": [
+      "Lasker"
+     ],
      "note": ""
     },
     {
@@ -11223,7 +11630,8 @@
      "count": 2400,
      "aliases": [
       "Small Center",
-      "Small Center Defence"
+      "Small Center Defence",
+      "Small Centre Defense"
      ],
      "note": ""
     },
@@ -11733,7 +12141,9 @@
      "display": "Bronstein Attack",
      "tier": "pawn",
      "count": 36000,
-     "aliases": [],
+     "aliases": [
+      "Bronstein"
+     ],
      "note": ""
     },
     {
@@ -12061,7 +12471,9 @@
      "display": "Zaitsev System",
      "tier": "pawn",
      "count": 3900,
-     "aliases": [],
+     "aliases": [
+      "Zaitsev"
+     ],
      "note": ""
     },
     {
@@ -12566,7 +12978,9 @@
      "display": "English Opening",
      "tier": "pawn",
      "count": 68000,
-     "aliases": [],
+     "aliases": [
+      "English"
+     ],
      "note": ""
     },
     {
@@ -12787,7 +13201,9 @@
      "display": "Zukertort Opening",
      "tier": "pawn",
      "count": 68000,
-     "aliases": [],
+     "aliases": [
+      "Zukertort"
+     ],
      "note": ""
     },
     {
@@ -13233,7 +13649,9 @@
      "display": "English Opening",
      "tier": "pawn",
      "count": 68000,
-     "aliases": [],
+     "aliases": [
+      "English"
+     ],
      "note": ""
     },
     {
@@ -13275,7 +13693,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Center"
+      "Center",
+      "Centre Game"
      ],
      "note": ""
     },
@@ -13290,7 +13709,9 @@
      "display": "Center Game Accepted",
      "tier": "pawn",
      "count": 10100,
-     "aliases": [],
+     "aliases": [
+      "Centre Game Accepted"
+     ],
      "note": ""
     },
     {
@@ -13961,7 +14382,8 @@
      "tier": "pawn",
      "count": 24000,
      "aliases": [
-      "Center"
+      "Center",
+      "Centre Attack"
      ],
      "note": ""
     },
@@ -14072,7 +14494,8 @@
      "tier": "pawn",
      "count": 21700,
      "aliases": [
-      "Center"
+      "Center",
+      "Centre Attack"
      ],
      "note": ""
     },
@@ -14081,7 +14504,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Center Holding"
+      "Center Holding",
+      "Centre Holding Variation"
      ],
      "note": ""
     },
@@ -14320,7 +14744,9 @@
      "display": "Anderssen Variation",
      "tier": "pawn",
      "count": 48100,
-     "aliases": [],
+     "aliases": [
+      "Anderssen"
+     ],
      "note": ""
     },
     {
@@ -14648,7 +15074,9 @@
      "display": "Rubinstein Variation",
      "tier": "pawn",
      "count": 68000,
-     "aliases": [],
+     "aliases": [
+      "Rubinstein"
+     ],
      "note": ""
     },
     {
@@ -14698,7 +15126,9 @@
      "display": "Capablanca System",
      "tier": "pawn",
      "count": 8500,
-     "aliases": [],
+     "aliases": [
+      "Capablanca"
+     ],
      "note": ""
     },
     {
@@ -14889,7 +15319,8 @@
      "tier": "pawn",
      "count": 34000,
      "aliases": [
-      "Anderssen Defence"
+      "Anderssen Defence",
+      "Anderssen"
      ],
      "note": ""
     },
@@ -14930,7 +15361,8 @@
      "tier": "pawn",
      "count": 6000,
      "aliases": [
-      "Bogoljubow Defence"
+      "Bogoljubow Defence",
+      "Bogoljubow"
      ],
      "note": ""
     },
@@ -15694,7 +16126,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Pawn Center"
+      "Pawn Center",
+      "Pawn Centre Variation"
      ],
      "note": ""
     }
@@ -15913,7 +16346,9 @@
      "display": "Charousek Gambit",
      "tier": "pawn",
      "count": 68000,
-     "aliases": [],
+     "aliases": [
+      "Charousek"
+     ],
      "note": ""
     },
     {
@@ -16552,7 +16987,9 @@
      "display": "Nimzowitsch Attack",
      "tier": "pawn",
      "count": 8500,
-     "aliases": [],
+     "aliases": [
+      "Nimzowitsch"
+     ],
      "note": ""
     },
     {
@@ -17796,7 +18233,9 @@
      "display": "Alekhine Gambit",
      "tier": "pawn",
      "count": 44500,
-     "aliases": [],
+     "aliases": [
+      "Alekhine"
+     ],
      "note": ""
     },
     {
@@ -19019,14 +19458,19 @@
      "display": "Center Attack",
      "tier": "pawn",
      "count": 39400,
-     "aliases": [],
+     "aliases": [
+      "Centre Attack",
+      "Center"
+     ],
      "note": ""
     },
     {
      "display": "Center Variation",
      "tier": "pawn",
      "count": 22900,
-     "aliases": [],
+     "aliases": [
+      "Centre Variation"
+     ],
      "note": ""
     },
     {
@@ -19308,7 +19752,9 @@
      "display": "Hungarian Attack",
      "tier": "pawn",
      "count": 31700,
-     "aliases": [],
+     "aliases": [
+      "Hungarian"
+     ],
      "note": ""
     },
     {
@@ -28278,7 +28724,8 @@
      "tier": "rook",
      "count": 23600,
      "aliases": [
-      "Lasker"
+      "Lasker",
+      "Emanuel"
      ],
      "note": "1868"
     },
@@ -28287,7 +28734,8 @@
      "tier": "bishop",
      "count": 24800,
      "aliases": [
-      "Alekhine"
+      "Alekhine",
+      "Alexander"
      ],
      "note": "1892"
     },
@@ -28296,7 +28744,8 @@
      "tier": "king",
      "count": 21400,
      "aliases": [
-      "Steinitz"
+      "Steinitz",
+      "Wilhelm"
      ],
      "note": "1836"
     }
@@ -28312,7 +28761,8 @@
      "tier": "rook",
      "count": 28100,
      "aliases": [
-      "Spassky"
+      "Spassky",
+      "Boris"
      ],
      "note": ""
     }
@@ -28328,7 +28778,8 @@
      "tier": "bishop",
      "count": 33400,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     }
@@ -28344,7 +28795,8 @@
      "tier": "rook",
      "count": 24600,
      "aliases": [
-      "Ding"
+      "Ding",
+      "Liren"
      ],
      "note": ""
     }
@@ -28360,7 +28812,8 @@
      "tier": "queen",
      "count": 14300,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": ""
     }
@@ -28377,7 +28830,8 @@
      "count": 54800,
      "aliases": [
       "Karpov",
-      "Anatoli Karpov"
+      "Anatoli Karpov",
+      "Anatoly"
      ],
      "note": "Five matches between 1984 and 1990."
     },
@@ -28389,7 +28843,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": "New York, 1995."
     },
@@ -28398,7 +28853,8 @@
      "tier": "pawn",
      "count": 24100,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": "London, 2000."
     },
@@ -28407,7 +28863,8 @@
      "tier": "pawn",
      "count": 9600,
      "aliases": [
-      "Short"
+      "Short",
+      "Nigel"
      ],
      "note": "London, 1993."
     }
@@ -28426,7 +28883,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": "2013 and 2014."
     },
@@ -28438,7 +28896,8 @@
       "Nepomniachtchi",
       "Nepo",
       "Ian Nepo",
-      "Nepomniachchi"
+      "Nepomniachchi",
+      "Ian"
      ],
      "note": "2021."
     },
@@ -28448,7 +28907,8 @@
      "count": 31900,
      "aliases": [
       "Caruana",
-      "Fabi"
+      "Fabi",
+      "Fabiano"
      ],
      "note": "2018."
     },
@@ -28459,7 +28919,8 @@
      "aliases": [
       "Karjakin",
       "Sergei Karjakin",
-      "Kariakin"
+      "Kariakin",
+      "Sergey"
      ],
      "note": "2016."
     }
@@ -28483,7 +28944,9 @@
      "count": 33100,
      "aliases": [
       "New York City",
-      "NYC"
+      "NYC",
+      "York",
+      "New"
      ],
      "note": "2016."
     },
@@ -28584,7 +29047,9 @@
      "tier": "pawn",
      "count": 52800,
      "aliases": [
-      "Deepblue"
+      "Deepblue",
+      "Blue",
+      "Deep"
      ],
      "note": "Beat Kasparov in their 1997 match."
     },
@@ -28605,7 +29070,8 @@
       "Leela",
       "LCZero",
       "Lc0",
-      "Leela Zero"
+      "Leela Zero",
+      "Zero"
      ],
      "note": ""
     },
@@ -28648,7 +29114,9 @@
      "display": "Deep Thought",
      "tier": "pawn",
      "count": 2100,
-     "aliases": [],
+     "aliases": [
+      "Thought"
+     ],
      "note": ""
     },
     {
@@ -28673,7 +29141,8 @@
      "count": 48300,
      "aliases": [
       "Immortal",
-      "Immortal Game"
+      "Immortal Game",
+      "Game"
      ],
      "note": "Anderssen against Kieseritzky, 1851."
     },
@@ -28712,7 +29181,8 @@
      "tier": "pawn",
      "count": 7400,
      "aliases": [
-      "Kasparov Immortal"
+      "Kasparov Immortal",
+      "Kasparov's"
      ],
      "note": "Against Topalov, 1999."
     },
@@ -28747,7 +29217,8 @@
      "count": 68000,
      "aliases": [
       "Spassky",
-      "Spasky"
+      "Spasky",
+      "Boris"
      ],
      "note": ""
     },
@@ -28757,7 +29228,8 @@
      "count": 19100,
      "aliases": [
       "Petrosian",
-      "Petrosyan"
+      "Petrosyan",
+      "Tigran"
      ],
      "note": ""
     },
@@ -28766,7 +29238,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Taimanov"
+      "Taimanov",
+      "Mark"
      ],
      "note": ""
     },
@@ -28775,7 +29248,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Larsen"
+      "Larsen",
+      "Bent"
      ],
      "note": ""
     }
@@ -28792,7 +29266,8 @@
      "count": 68000,
      "aliases": [
       "Kasparov",
-      "Gary Kasparov"
+      "Gary Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -28803,7 +29278,8 @@
      "aliases": [
       "Korchnoi",
       "Victor Korchnoi",
-      "Kortschnoi"
+      "Kortschnoi",
+      "Viktor"
      ],
      "note": ""
     },
@@ -28815,7 +29291,8 @@
       "Anand",
       "Vishy Anand",
       "Vishy",
-      "Vishwanathan Anand"
+      "Vishwanathan Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -28824,7 +29301,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Timman"
+      "Timman",
+      "Jan"
      ],
      "note": ""
     },
@@ -28833,7 +29311,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Kamsky"
+      "Kamsky",
+      "Gata"
      ],
      "note": ""
     }
@@ -28850,7 +29329,8 @@
      "count": 68000,
      "aliases": [
       "Tal",
-      "Misha Tal"
+      "Misha Tal",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -28861,7 +29341,8 @@
      "aliases": [
       "Smyslov",
       "Vassily Smyslov",
-      "Vasili Smyslov"
+      "Vasili Smyslov",
+      "Vasily"
      ],
      "note": ""
     },
@@ -28871,7 +29352,8 @@
      "count": 5300,
      "aliases": [
       "Petrosian",
-      "Petrosyan"
+      "Petrosyan",
+      "Tigran"
      ],
      "note": ""
     },
@@ -28880,7 +29362,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Bronstein"
+      "Bronstein",
+      "David"
      ],
      "note": ""
     }
@@ -28907,7 +29390,8 @@
      "count": 36000,
      "aliases": [
       "Kasparov",
-      "Gary Kasparov"
+      "Gary Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -28916,7 +29400,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -28926,7 +29411,8 @@
      "count": 10100,
      "aliases": [
       "Karpov",
-      "Anatoli Karpov"
+      "Anatoli Karpov",
+      "Anatoly"
      ],
      "note": ""
     },
@@ -28935,7 +29421,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Topalov"
+      "Topalov",
+      "Veselin"
      ],
      "note": ""
     },
@@ -28944,7 +29431,8 @@
      "tier": "pawn",
      "count": 2800,
      "aliases": [
-      "Gelfand"
+      "Gelfand",
+      "Boris"
      ],
      "note": ""
     },
@@ -28954,7 +29442,8 @@
      "count": 1500,
      "aliases": [
       "Shirov",
-      "Alexey Shirov"
+      "Alexey Shirov",
+      "Alexei"
      ],
      "note": ""
     }
@@ -28982,7 +29471,8 @@
      "count": 31700,
      "aliases": [
       "Steinitz",
-      "William Steinitz"
+      "William Steinitz",
+      "Wilhelm"
      ],
      "note": ""
     },
@@ -28991,7 +29481,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Tarrasch"
+      "Tarrasch",
+      "Siegbert"
      ],
      "note": ""
     },
@@ -29000,7 +29491,8 @@
      "tier": "pawn",
      "count": 6900,
      "aliases": [
-      "Marshall"
+      "Marshall",
+      "Frank"
      ],
      "note": ""
     },
@@ -29010,7 +29502,8 @@
      "count": 3200,
      "aliases": [
       "Schlechter",
-      "Karl Schlechter"
+      "Karl Schlechter",
+      "Carl"
      ],
      "note": ""
     },
@@ -29020,7 +29513,8 @@
      "count": 1500,
      "aliases": [
       "Janowski",
-      "David Janowski"
+      "David Janowski",
+      "Dawid"
      ],
      "note": ""
     }
@@ -29036,7 +29530,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Botvinnik"
+      "Botvinnik",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -29047,7 +29542,8 @@
      "aliases": [
       "Smyslov",
       "Vassily Smyslov",
-      "Vasili Smyslov"
+      "Vasili Smyslov",
+      "Vasily"
      ],
      "note": ""
     },
@@ -29056,7 +29552,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Keres"
+      "Keres",
+      "Paul"
      ],
      "note": ""
     },
@@ -29065,7 +29562,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": ""
     },
@@ -29075,7 +29573,8 @@
      "count": 1500,
      "aliases": [
       "Reshevsky",
-      "Sammy Reshevsky"
+      "Sammy Reshevsky",
+      "Samuel"
      ],
      "note": ""
     }
@@ -29091,7 +29590,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Queens Gambit"
+      "Queens Gambit",
+      "Gambit"
      ],
      "note": ""
     },
@@ -29108,7 +29608,10 @@
      "display": "Pawn Sacrifice",
      "tier": "pawn",
      "count": 29100,
-     "aliases": [],
+     "aliases": [
+      "Sacrifice",
+      "Pawn"
+     ],
      "note": ""
     },
     {
@@ -29123,7 +29626,8 @@
      "tier": "pawn",
      "count": 12500,
      "aliases": [
-      "Luzhin Defense"
+      "Luzhin Defense",
+      "Defence"
      ],
      "note": ""
     },
@@ -29138,21 +29642,30 @@
      "display": "Knight Moves",
      "tier": "pawn",
      "count": 5300,
-     "aliases": [],
+     "aliases": [
+      "Moves",
+      "Knight"
+     ],
      "note": ""
     },
     {
      "display": "Brooklyn Castle",
      "tier": "pawn",
      "count": 3500,
-     "aliases": [],
+     "aliases": [
+      "Castle",
+      "Brooklyn"
+     ],
      "note": ""
     },
     {
      "display": "Critical Thinking",
      "tier": "pawn",
      "count": 2300,
-     "aliases": [],
+     "aliases": [
+      "Thinking",
+      "Critical"
+     ],
      "note": ""
     },
     {
@@ -29160,7 +29673,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Dark Horse"
+      "Dark Horse",
+      "Horse"
      ],
      "note": ""
     }
@@ -29175,7 +29689,9 @@
      "display": "My System",
      "tier": "pawn",
      "count": 68000,
-     "aliases": [],
+     "aliases": [
+      "System"
+     ],
      "note": ""
     },
     {
@@ -29193,7 +29709,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Fischer Teaches Chess"
+      "Fischer Teaches Chess",
+      "Chess"
      ],
      "note": ""
     },
@@ -29212,7 +29729,8 @@
      "count": 10100,
      "aliases": [
       "Endgame Manual",
-      "Dvoretsky"
+      "Dvoretsky",
+      "Manual"
      ],
      "note": ""
     },
@@ -29264,7 +29782,8 @@
      "count": 68000,
      "aliases": [
       "Dvorkovich",
-      "Arkadi Dvorkovich"
+      "Arkadi Dvorkovich",
+      "Arkady"
      ],
      "note": ""
     },
@@ -29283,7 +29802,8 @@
      "tier": "pawn",
      "count": 14800,
      "aliases": [
-      "Euwe"
+      "Euwe",
+      "Max"
      ],
      "note": ""
     },
@@ -29292,7 +29812,8 @@
      "tier": "pawn",
      "count": 6900,
      "aliases": [
-      "Campomanes"
+      "Campomanes",
+      "Florencio"
      ],
      "note": ""
     },
@@ -29301,7 +29822,8 @@
      "tier": "pawn",
      "count": 3200,
      "aliases": [
-      "Rogard"
+      "Rogard",
+      "Folke"
      ],
      "note": ""
     },
@@ -29310,7 +29832,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Rueb"
+      "Rueb",
+      "Alexander"
      ],
      "note": ""
     }
@@ -29326,7 +29849,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Carlsen"
+      "Carlsen",
+      "Magnus"
      ],
      "note": ""
     },
@@ -29335,7 +29859,8 @@
      "tier": "pawn",
      "count": 39400,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -29344,7 +29869,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Aronian"
+      "Aronian",
+      "Levon"
      ],
      "note": ""
     },
@@ -29353,7 +29879,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Svidler"
+      "Svidler",
+      "Peter"
      ],
      "note": ""
     },
@@ -29362,7 +29889,8 @@
      "tier": "pawn",
      "count": 7700,
      "aliases": [
-      "Gelfand"
+      "Gelfand",
+      "Boris"
      ],
      "note": ""
     },
@@ -29371,7 +29899,8 @@
      "tier": "pawn",
      "count": 4500,
      "aliases": [
-      "Grischuk"
+      "Grischuk",
+      "Alexander"
      ],
      "note": ""
     },
@@ -29380,7 +29909,8 @@
      "tier": "pawn",
      "count": 2600,
      "aliases": [
-      "Ivanchuk"
+      "Ivanchuk",
+      "Vasyl"
      ],
      "note": ""
     },
@@ -29389,7 +29919,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Radjabov"
+      "Radjabov",
+      "Teimour"
      ],
      "note": ""
     }
@@ -29405,7 +29936,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Karjakin"
+      "Karjakin",
+      "Sergey"
      ],
      "note": ""
     },
@@ -29414,7 +29946,8 @@
      "tier": "pawn",
      "count": 39400,
      "aliases": [
-      "Caruana"
+      "Caruana",
+      "Fabiano"
      ],
      "note": ""
     },
@@ -29423,7 +29956,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -29432,7 +29966,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Nakamura"
+      "Nakamura",
+      "Hikaru"
      ],
      "note": ""
     },
@@ -29441,7 +29976,8 @@
      "tier": "pawn",
      "count": 7700,
      "aliases": [
-      "Giri"
+      "Giri",
+      "Anish"
      ],
      "note": ""
     },
@@ -29450,7 +29986,8 @@
      "tier": "pawn",
      "count": 4500,
      "aliases": [
-      "Aronian"
+      "Aronian",
+      "Levon"
      ],
      "note": ""
     },
@@ -29459,7 +29996,8 @@
      "tier": "pawn",
      "count": 2600,
      "aliases": [
-      "Topalov"
+      "Topalov",
+      "Veselin"
      ],
      "note": ""
     },
@@ -29468,7 +30006,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Svidler"
+      "Svidler",
+      "Peter"
      ],
      "note": ""
     }
@@ -29484,7 +30023,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Caruana"
+      "Caruana",
+      "Fabiano"
      ],
      "note": ""
     },
@@ -29493,7 +30033,8 @@
      "tier": "pawn",
      "count": 39400,
      "aliases": [
-      "Kramnik"
+      "Kramnik",
+      "Vladimir"
      ],
      "note": ""
     },
@@ -29502,7 +30043,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Karjakin"
+      "Karjakin",
+      "Sergey"
      ],
      "note": ""
     },
@@ -29511,7 +30053,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Ding"
+      "Ding",
+      "Liren"
      ],
      "note": ""
     },
@@ -29520,7 +30063,8 @@
      "tier": "pawn",
      "count": 7700,
      "aliases": [
-      "Aronian"
+      "Aronian",
+      "Levon"
      ],
      "note": ""
     },
@@ -29529,7 +30073,8 @@
      "tier": "pawn",
      "count": 4500,
      "aliases": [
-      "Mamedyarov"
+      "Mamedyarov",
+      "Shakhriyar"
      ],
      "note": ""
     },
@@ -29547,7 +30092,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Grischuk"
+      "Grischuk",
+      "Alexander"
      ],
      "note": ""
     }
@@ -29563,7 +30109,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     },
@@ -29572,7 +30119,8 @@
      "tier": "pawn",
      "count": 39400,
      "aliases": [
-      "Nakamura"
+      "Nakamura",
+      "Hikaru"
      ],
      "note": ""
     },
@@ -29581,7 +30129,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Caruana"
+      "Caruana",
+      "Fabiano"
      ],
      "note": ""
     },
@@ -29590,7 +30139,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Nepomniachtchi"
+      "Nepomniachtchi",
+      "Ian"
      ],
      "note": ""
     },
@@ -29599,7 +30149,8 @@
      "tier": "pawn",
      "count": 7700,
      "aliases": [
-      "Praggnanandhaa"
+      "Praggnanandhaa",
+      "Rameshbabu"
      ],
      "note": ""
     },
@@ -29608,7 +30159,8 @@
      "tier": "pawn",
      "count": 4500,
      "aliases": [
-      "Firouzja"
+      "Firouzja",
+      "Alireza"
      ],
      "note": ""
     },
@@ -29617,7 +30169,8 @@
      "tier": "pawn",
      "count": 2600,
      "aliases": [
-      "Gujrathi"
+      "Gujrathi",
+      "Vidit"
      ],
      "note": ""
     },
@@ -29626,7 +30179,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Abasov"
+      "Abasov",
+      "Nijat"
      ],
      "note": ""
     }
@@ -29642,7 +30196,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Sindarov"
+      "Sindarov",
+      "Javokhir"
      ],
      "note": ""
     },
@@ -29651,7 +30206,8 @@
      "tier": "pawn",
      "count": 39400,
      "aliases": [
-      "Nakamura"
+      "Nakamura",
+      "Hikaru"
      ],
      "note": ""
     },
@@ -29660,7 +30216,8 @@
      "tier": "pawn",
      "count": 22900,
      "aliases": [
-      "Caruana"
+      "Caruana",
+      "Fabiano"
      ],
      "note": ""
     },
@@ -29669,7 +30226,8 @@
      "tier": "pawn",
      "count": 13300,
      "aliases": [
-      "Praggnanandhaa"
+      "Praggnanandhaa",
+      "Rameshbabu"
      ],
      "note": ""
     },
@@ -29678,7 +30236,8 @@
      "tier": "pawn",
      "count": 7700,
      "aliases": [
-      "Giri"
+      "Giri",
+      "Anish"
      ],
      "note": ""
     },
@@ -29696,7 +30255,8 @@
      "tier": "pawn",
      "count": 2600,
      "aliases": [
-      "Esipenko"
+      "Esipenko",
+      "Andrey"
      ],
      "note": ""
     },
@@ -29705,7 +30265,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Bluebaum"
+      "Bluebaum",
+      "Matthias"
      ],
      "note": ""
     }
@@ -29721,7 +30282,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Morphy"
+      "Morphy",
+      "Paul"
      ],
      "note": ""
     },
@@ -29730,7 +30292,8 @@
      "tier": "pawn",
      "count": 48100,
      "aliases": [
-      "Steinitz"
+      "Steinitz",
+      "Wilhelm"
      ],
      "note": ""
     },
@@ -29739,7 +30302,8 @@
      "tier": "pawn",
      "count": 34000,
      "aliases": [
-      "Anderssen"
+      "Anderssen",
+      "Adolf"
      ],
      "note": ""
     },
@@ -29748,7 +30312,8 @@
      "tier": "pawn",
      "count": 24000,
      "aliases": [
-      "Staunton"
+      "Staunton",
+      "Howard"
      ],
      "note": ""
     },
@@ -29757,7 +30322,8 @@
      "tier": "pawn",
      "count": 17000,
      "aliases": [
-      "Lasker"
+      "Lasker",
+      "Emanuel"
      ],
      "note": ""
     },
@@ -29766,7 +30332,8 @@
      "tier": "pawn",
      "count": 12000,
      "aliases": [
-      "Chigorin"
+      "Chigorin",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -29775,7 +30342,8 @@
      "tier": "pawn",
      "count": 8500,
      "aliases": [
-      "Blackburne"
+      "Blackburne",
+      "Joseph"
      ],
      "note": ""
     },
@@ -29784,7 +30352,8 @@
      "tier": "pawn",
      "count": 6000,
      "aliases": [
-      "Zukertort"
+      "Zukertort",
+      "Johannes"
      ],
      "note": ""
     },
@@ -29793,7 +30362,8 @@
      "tier": "pawn",
      "count": 4200,
      "aliases": [
-      "Tarrasch"
+      "Tarrasch",
+      "Siegbert"
      ],
      "note": ""
     },
@@ -29802,7 +30372,8 @@
      "tier": "pawn",
      "count": 3000,
      "aliases": [
-      "Kieseritzky"
+      "Kieseritzky",
+      "Lionel"
      ],
      "note": ""
     },
@@ -29811,7 +30382,8 @@
      "tier": "pawn",
      "count": 2100,
      "aliases": [
-      "Gunsberg"
+      "Gunsberg",
+      "Isidor"
      ],
      "note": ""
     },
@@ -29820,7 +30392,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Paulsen"
+      "Paulsen",
+      "Louis"
      ],
      "note": ""
     }
@@ -29836,7 +30409,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Lasker"
+      "Lasker",
+      "Emanuel"
      ],
      "note": ""
     },
@@ -29845,7 +30419,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Chigorin"
+      "Chigorin",
+      "Mikhail"
      ],
      "note": ""
     },
@@ -29854,7 +30429,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Zukertort"
+      "Zukertort",
+      "Johannes"
      ],
      "note": ""
     },
@@ -29863,7 +30439,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Gunsberg"
+      "Gunsberg",
+      "Isidor"
      ],
      "note": ""
     }
@@ -29879,7 +30456,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Kasparov"
+      "Kasparov",
+      "Garry"
      ],
      "note": ""
     },
@@ -29888,7 +30466,8 @@
      "tier": "pawn",
      "count": 19100,
      "aliases": [
-      "Anand"
+      "Anand",
+      "Viswanathan"
      ],
      "note": ""
     },
@@ -29897,7 +30476,8 @@
      "tier": "pawn",
      "count": 5300,
      "aliases": [
-      "Topalov"
+      "Topalov",
+      "Veselin"
      ],
      "note": ""
     },
@@ -29906,7 +30486,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Leko"
+      "Leko",
+      "Peter"
      ],
      "note": ""
     }
@@ -29922,7 +30503,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Gukesh"
+      "Gukesh",
+      "Dommaraju"
      ],
      "note": ""
     },
@@ -29931,7 +30513,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Praggnanandhaa"
+      "Praggnanandhaa",
+      "Rameshbabu"
      ],
      "note": ""
     },
@@ -29940,7 +30523,8 @@
      "tier": "pawn",
      "count": 10100,
      "aliases": [
-      "Erigaisi"
+      "Erigaisi",
+      "Arjun"
      ],
      "note": ""
     },
@@ -29949,7 +30533,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Gujrathi"
+      "Gujrathi",
+      "Vidit"
      ],
      "note": ""
     },
@@ -29958,7 +30543,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Harikrishna"
+      "Harikrishna",
+      "Pentala"
      ],
      "note": ""
     }
@@ -29974,7 +30560,8 @@
      "tier": "pawn",
      "count": 68000,
      "aliases": [
-      "Deshmukh"
+      "Deshmukh",
+      "Divya"
      ],
      "note": ""
     },
@@ -29983,7 +30570,8 @@
      "tier": "pawn",
      "count": 26200,
      "aliases": [
-      "Vaishali"
+      "Vaishali",
+      "Rameshbabu"
      ],
      "note": ""
     },
@@ -29993,7 +30581,8 @@
      "count": 10100,
      "aliases": [
       "Harika",
-      "Harika Dronavalli"
+      "Harika Dronavalli",
+      "Dronavalli"
      ],
      "note": ""
     },
@@ -30002,7 +30591,8 @@
      "tier": "pawn",
      "count": 3900,
      "aliases": [
-      "Sachdev"
+      "Sachdev",
+      "Tania"
      ],
      "note": ""
     },
@@ -30011,7 +30601,8 @@
      "tier": "pawn",
      "count": 1500,
      "aliases": [
-      "Agrawal"
+      "Agrawal",
+      "Vantika"
      ],
      "note": ""
     }
