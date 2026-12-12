@@ -55,7 +55,7 @@
      "note": ""
     },
     {
-     "display": "Jos├® Ra├║l Capablanca",
+     "display": "José Raúl Capablanca",
      "tier": "knight",
      "count": 43800,
      "aliases": [
@@ -228,8 +228,8 @@
      "note": "Capablanca, 1927"
     },
     {
-     "display": "Jos├® Ra├║l Capablanca",
-     "tier": "bishop",
+     "display": "José Raúl Capablanca",
+     "tier": "rook",
      "count": 11200,
      "aliases": [
       "Capablanca"
@@ -244,6 +244,15 @@
       "Euwe"
      ],
      "note": "Alekhine, 1935"
+    },
+    {
+     "display": "Mikhail Botvinnik",
+     "tier": "bishop",
+     "count": 11800,
+     "aliases": [
+      "Botvinnik"
+     ],
+     "note": "Smyslov, 1958 · Tal, 1961"
     },
     {
      "display": "Vasily Smyslov",
@@ -265,7 +274,7 @@
     },
     {
      "display": "Tigran Petrosian",
-     "tier": "rook",
+     "tier": "queen",
      "count": 7600,
      "aliases": [
       "Petrosian"
@@ -292,7 +301,7 @@
     },
     {
      "display": "Gukesh Dommaraju",
-     "tier": "queen",
+     "tier": "king",
      "count": 3100,
      "aliases": [
       "Gukesh"
@@ -307,15 +316,6 @@
       "Lasker"
      ],
      "note": "Steinitz, 1894"
-    },
-    {
-     "display": "Wilhelm Steinitz",
-     "tier": "king",
-     "count": 2100,
-     "aliases": [
-      "Steinitz"
-     ],
-     "note": "Zukertort, 1886"
     }
    ]
   },
@@ -344,19 +344,10 @@
     },
     {
      "display": "Vladimir Kramnik",
-     "tier": "bishop",
+     "tier": "rook",
      "count": 38400,
      "aliases": [
       "Kramnik"
-     ],
-     "note": ""
-    },
-    {
-     "display": "Garry Kasparov",
-     "tier": "rook",
-     "count": 25400,
-     "aliases": [
-      "Kasparov"
      ],
      "note": ""
     },
@@ -729,7 +720,7 @@
      "note": ""
     },
     {
-     "display": "Leinier Dom├¡nguez",
+     "display": "Leinier Domínguez",
      "tier": "rook",
      "count": 15800,
      "aliases": [
@@ -933,7 +924,7 @@
      "note": ""
     },
     {
-     "display": "Ruy L├│pez",
+     "display": "Ruy López",
      "tier": "pawn",
      "count": 65800,
      "aliases": [
@@ -1011,7 +1002,7 @@
      "note": ""
     },
     {
-     "display": "Gr├╝nfeld Defense",
+     "display": "Grünfeld Defense",
      "tier": "bishop",
      "count": 23100,
      "aliases": [
@@ -1138,7 +1129,7 @@
      "note": ""
     },
     {
-     "display": "Ruy L├│pez",
+     "display": "Ruy López",
      "tier": "knight",
      "count": 54100,
      "aliases": [
@@ -1283,7 +1274,7 @@
      "note": ""
     },
     {
-     "display": "Gr├╝nfeld Defense",
+     "display": "Grünfeld Defense",
      "tier": "bishop",
      "count": 24800,
      "aliases": [
@@ -1403,7 +1394,7 @@
      "count": 28600,
      "aliases": [
       "Ruy Lopez",
-      "Ruy L├│pez"
+      "Ruy López"
      ],
      "note": ""
     },
@@ -1501,7 +1492,7 @@
    "text": "Name a chess opening named after a person.",
    "answers": [
     {
-     "display": "Ruy L├│pez",
+     "display": "Ruy López",
      "tier": "pawn",
      "count": 57400,
      "aliases": [
@@ -1528,7 +1519,7 @@
      "note": ""
     },
     {
-     "display": "AlekhineÔÇÖs Defense",
+     "display": "Alekhine’s Defense",
      "tier": "knight",
      "count": 27800,
      "aliases": [
@@ -1548,7 +1539,7 @@
      "note": ""
     },
     {
-     "display": "Gr├╝nfeld Defense",
+     "display": "Grünfeld Defense",
      "tier": "bishop",
      "count": 23700,
      "aliases": [
@@ -1837,18 +1828,18 @@
      "note": ""
     },
     {
-     "display": "L├®gal's mate",
+     "display": "Légal's mate",
      "tier": "bishop",
      "count": 19700,
      "aliases": [
       "Legals mate",
       "Legal mate",
-      "LegalÔÇÖs mate"
+      "Legal’s mate"
      ],
      "note": ""
     },
     {
-     "display": "AnastasiaÔÇÖs mate",
+     "display": "Anastasia’s mate",
      "tier": "bishop",
      "count": 11400,
      "aliases": [
@@ -1880,7 +1871,7 @@
      "note": ""
     },
     {
-     "display": "GrecoÔÇÖs mate",
+     "display": "Greco’s mate",
      "tier": "queen",
      "count": 4800,
      "aliases": [
@@ -2285,7 +2276,7 @@
       "queen to f7",
       "h5f7"
      ],
-     "note": "ScholarÔÇÖs mate."
+     "note": "Scholar’s mate."
     }
    ],
    "kind": "board",
@@ -2394,98 +2385,91 @@
     }
    ],
    "kind": "board",
-   "fen": "7k/6p1/5N2/8/8/8/6K1/R7 w - - 0 1"
+   "fen": "7k/p5p1/5N2/8/8/8/6K1/R7 w - - 0 1"
   }
  ],
  "history": [
   {
    "id": "history-year",
    "category": "history",
-   "text": "Name a year in which a World Chess Championship match was played.",
+   "text": "Name a year in which a World Chess Championship was decided.",
    "answers": [
     {
      "display": "1972",
      "tier": "pawn",
      "count": 61200,
      "aliases": [],
-     "note": "FischerÔÇôSpassky"
+     "note": "Fischer–Spassky"
     },
     {
      "display": "2023",
      "tier": "pawn",
      "count": 42100,
      "aliases": [],
-     "note": "DingÔÇôNepomniachtchi"
+     "note": "Ding–Nepomniachtchi"
     },
     {
      "display": "2024",
      "tier": "pawn",
      "count": 39800,
      "aliases": [],
-     "note": "GukeshÔÇôDing"
+     "note": "Gukesh–Ding"
     },
     {
      "display": "1985",
-     "tier": "pawn",
+     "tier": "knight",
      "count": 38600,
      "aliases": [],
-     "note": "KasparovÔÇôKarpov"
+     "note": "Kasparov–Karpov"
     },
     {
      "display": "2013",
      "tier": "knight",
      "count": 36400,
      "aliases": [],
-     "note": "CarlsenÔÇôAnand"
+     "note": "Carlsen–Anand"
     },
     {
      "display": "2000",
      "tier": "knight",
      "count": 27100,
      "aliases": [],
-     "note": "KramnikÔÇôKasparov"
-    },
-    {
-     "display": "1997",
-     "tier": "knight",
-     "count": 25800,
-     "aliases": [],
-     "note": "KasparovÔÇôAnand"
+     "note": "Kramnik–Kasparov"
     },
     {
      "display": "2016",
      "tier": "knight",
      "count": 23100,
      "aliases": [],
-     "note": "CarlsenÔÇôKarjakin"
+     "note": "Carlsen–Karjakin"
     },
     {
      "display": "2021",
      "tier": "knight",
      "count": 22400,
      "aliases": [],
-     "note": "CarlsenÔÇôNepomniachtchi"
+     "note": "Carlsen–Nepomniachtchi"
     },
     {
      "display": "1927",
      "tier": "knight",
      "count": 21400,
      "aliases": [],
-     "note": "AlekhineÔÇôCapablanca"
+     "note": "Alekhine–Capablanca"
     },
     {
      "display": "1886",
      "tier": "bishop",
      "count": 12400,
      "aliases": [],
-     "note": "SteinitzÔÇôZukertort"
+     "note": "Steinitz–Zukertort"
     },
     {
      "display": "1935",
      "tier": "bishop",
      "count": 11200,
      "aliases": [],
-     "note": "EuweÔÇôAlekhine"
+     "note": "Euwe–Alekhine"
     },
     {
      "display": "1948",
@@ -2499,91 +2483,84 @@
      "tier": "bishop",
      "count": 8700,
      "aliases": [],
-     "note": "SmyslovÔÇôBotvinnik"
+     "note": "Smyslov–Botvinnik"
     },
     {
      "display": "1960",
      "tier": "bishop",
      "count": 8100,
      "aliases": [],
-     "note": "TalÔÇôBotvinnik"
+     "note": "Tal–Botvinnik"
     },
     {
      "display": "1963",
      "tier": "bishop",
      "count": 7600,
      "aliases": [],
-     "note": "PetrosianÔÇôBotvinnik"
+     "note": "Petrosian–Botvinnik"
     },
     {
      "display": "1969",
      "tier": "rook",
      "count": 7100,
      "aliases": [],
-     "note": "SpasskyÔÇôPetrosian"
+     "note": "Spassky–Petrosian"
     },
     {
      "display": "1978",
      "tier": "rook",
      "count": 6900,
      "aliases": [],
-     "note": "KarpovÔÇôKorchnoi"
+     "note": "Karpov–Korchnoi"
     },
     {
      "display": "1990",
      "tier": "rook",
      "count": 6600,
      "aliases": [],
-     "note": "KasparovÔÇôKarpov"
+     "note": "Kasparov–Karpov"
     },
     {
      "display": "2006",
      "tier": "rook",
      "count": 6200,
      "aliases": [],
-     "note": "KramnikÔÇôTopalov"
-    },
-    {
-     "display": "1975",
-     "tier": "rook",
-     "count": 5400,
-     "aliases": [],
-     "note": "Karpov awarded the title"
+     "note": "Kramnik–Topalov"
     },
     {
      "display": "1894",
      "tier": "rook",
      "count": 4800,
      "aliases": [],
-     "note": "LaskerÔÇôSteinitz"
+     "note": "Lasker–Steinitz"
     },
     {
      "display": "1921",
-     "tier": "queen",
+     "tier": "rook",
      "count": 4300,
      "aliases": [],
-     "note": "CapablancaÔÇôLasker"
+     "note": "Capablanca–Lasker"
     },
     {
      "display": "1937",
      "tier": "queen",
      "count": 3900,
      "aliases": [],
-     "note": "AlekhineÔÇôEuwe"
+     "note": "Alekhine–Euwe"
     },
     {
      "display": "1958",
      "tier": "queen",
      "count": 3600,
      "aliases": [],
-     "note": "BotvinnikÔÇôSmyslov"
+     "note": "Botvinnik–Smyslov"
     },
     {
      "display": "1961",
      "tier": "queen",
      "count": 3200,
      "aliases": [],
-     "note": "BotvinnikÔÇôTal"
+     "note": "Botvinnik–Tal"
     },
     {
      "display": "2007",
@@ -2597,35 +2574,35 @@
      "tier": "queen",
      "count": 2800,
      "aliases": [],
-     "note": "AnandÔÇôKramnik"
+     "note": "Anand–Kramnik"
     },
     {
      "display": "2010",
-     "tier": "king",
+     "tier": "queen",
      "count": 2600,
      "aliases": [],
-     "note": "AnandÔÇôTopalov"
+     "note": "Anand–Topalov"
     },
     {
      "display": "2012",
      "tier": "king",
      "count": 2400,
      "aliases": [],
-     "note": "AnandÔÇôGelfand"
+     "note": "Anand–Gelfand"
     },
     {
      "display": "2014",
      "tier": "king",
      "count": 2300,
      "aliases": [],
-     "note": "CarlsenÔÇôAnand"
+     "note": "Carlsen–Anand"
     },
     {
      "display": "2018",
      "tier": "king",
      "count": 2200,
      "aliases": [],
-     "note": "CarlsenÔÇôCaruana"
+     "note": "Carlsen–Caruana"
     }
    ]
   },
@@ -2635,7 +2612,7 @@
    "text": "Name a world champion born in the 1800s.",
    "answers": [
     {
-     "display": "Jos├® Ra├║l Capablanca",
+     "display": "José Raúl Capablanca",
      "tier": "pawn",
      "count": 31200,
      "aliases": [
